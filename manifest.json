@@ -1,0 +1,1928 @@
+{
+ "source_bucket": "uri410/NovelBook_Extend",
+ "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
+ "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
+ "encoded_file_count": 213,
+ "total_size_source": 1645777854,
+ "total_size_encoded": 5266494479,
+ "files": [
+  {
+   "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
+   "encoded_path": "Extensions/truyenchu/Kho Truyện NovelBook/KhoTruyenNovelBook.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 20532,
+   "size_encoded": 65704,
+   "sha256": "01c734bb9ed2fcce545db7d29158527a5aa1ba97b8b6698da6dd856c932f7d33",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/StorySources/apptruyenchu.pro/App_Truyện_Chữ.json",
+   "encoded_path": "Extensions/truyenchu/apptruyenchu.pro/App_Truyện_Chữ.json.mahoa.txt",
+   "method": "text",
+   "size_source": 387,
+   "size_encoded": 1280,
+   "sha256": "84809076d282ae31c1767e38159818cbf6f806cb8b71ddfad3586098857c20ad",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/apptruyenchu.pro/App_Truyện_Chữ.zip",
+   "encoded_path": "Extensions/truyenchu/apptruyenchu.pro/App_Truyện_Chữ.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 11609,
+   "size_encoded": 37150,
+   "sha256": "257bfc00d8bfe6cf6474ce969de2e8ac4c471b92b8c1c6d8a626e91006ab00cd",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/StorySources/blhvip.vn [ivanzzz]/Bàn_Long.json",
+   "encoded_path": "Extensions/truyenchu/blhvip.vn [ivanzzz]/Bàn_Long.json.mahoa.txt",
+   "method": "text",
+   "size_source": 347,
+   "size_encoded": 1167,
+   "sha256": "65da4d2c3287b805084422bcaf87519c8ac50d84d206132139a49bfb9f725094",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/blhvip.vn [ivanzzz]/Bàn_Long.zip",
+   "encoded_path": "Extensions/truyenchu/blhvip.vn [ivanzzz]/Bàn_Long.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 14536,
+   "size_encoded": 46516,
+   "sha256": "5c10dc13d4b812a9df5c26c6e1886e1ca6c22886e6ba81a2033db8beef481a53",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/StorySources/doctruyen14.biz/Đọc_Truyện_14.json",
+   "encoded_path": "Extensions/truyenchu/doctruyen14.biz/Đọc_Truyện_14.json.mahoa.txt",
+   "method": "text",
+   "size_source": 388,
+   "size_encoded": 1304,
+   "sha256": "c18796586524315595039974fd95874a6f095b5c4dbf87b68ec8ad9ea505099d",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/doctruyen14.biz/Đọc_Truyện_14.zip",
+   "encoded_path": "Extensions/truyenchu/doctruyen14.biz/Đọc_Truyện_14.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 8400,
+   "size_encoded": 26880,
+   "sha256": "404dcfa47a2dc6ae62f59029775f4404eb04dea32db3a48a26cb09fcbfbd3caf",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/StorySources/dualeotruyenfull.net/dualeotruyenfull.json",
+   "encoded_path": "Extensions/truyenchu/dualeotruyenfull.net/dualeotruyenfull.json.mahoa.txt",
+   "method": "text",
+   "size_source": 378,
+   "size_encoded": 1318,
+   "sha256": "b2ff2e572115253c8dec1cffcff41af3ad05560388aa5f38c1511219fe435fe2",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/dualeotruyenfull.net/dualeotruyenfull.zip",
+   "encoded_path": "Extensions/truyenchu/dualeotruyenfull.net/dualeotruyenfull.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 17373,
+   "size_encoded": 55594,
+   "sha256": "e0702e01615b57b106638cbd1dca63e535083e15911b36b210e7d30264c2fc3c",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/StorySources/gaumeoteam.com/Gấu_Mèo_Team.json",
+   "encoded_path": "Extensions/truyenchu/gaumeoteam.com/Gấu_Mèo_Team.json.mahoa.txt",
+   "method": "text",
+   "size_source": 367,
+   "size_encoded": 1214,
+   "sha256": "8176b6f75f10d05aa08b6f9dbd928fae9e9ff9f76e05a84f719ef9102cb7d638",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/gaumeoteam.com/Gấu_Mèo_Team.zip",
+   "encoded_path": "Extensions/truyenchu/gaumeoteam.com/Gấu_Mèo_Team.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 25752,
+   "size_encoded": 82408,
+   "sha256": "b22c6f0e29077e5abcfac85aa83445ddeb692ef14cd15a016b5c8786e938638b",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/StorySources/gioitruyen.com/Giới_Truyện.json",
+   "encoded_path": "Extensions/truyenchu/gioitruyen.com/Giới_Truyện.json.mahoa.txt",
+   "method": "text",
+   "size_source": 369,
+   "size_encoded": 1220,
+   "sha256": "4128bc2ad52ba0185aa986d70f39708902e2fe7d3e018115f09d40229dea21db",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/gioitruyen.com/Giới_Truyện.zip",
+   "encoded_path": "Extensions/truyenchu/gioitruyen.com/Giới_Truyện.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 10862,
+   "size_encoded": 34760,
+   "sha256": "a53b9e28a2d11be4bdc21bb6de55e728900eecca671d486fc681ca5694604d55",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/StorySources/hangtruyenchu.com/Hang_Truyện_Chữ.json",
+   "encoded_path": "Extensions/truyenchu/hangtruyenchu.com/Hang_Truyện_Chữ.json.mahoa.txt",
+   "method": "text",
+   "size_source": 393,
+   "size_encoded": 1306,
+   "sha256": "cabc9ea341e462eff5125d1cf0c9699d1c89c69ec7e10f5f23eb070a2825759b",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/hangtruyenchu.com/Hang_Truyện_Chữ.zip",
+   "encoded_path": "Extensions/truyenchu/hangtruyenchu.com/Hang_Truyện_Chữ.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 13314,
+   "size_encoded": 42606,
+   "sha256": "fd03b555aeb373b03650590d98567d8b96b3b349365765f0628cfee107d2e860",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/StorySources/hongtrateam.com/Hong_Tra_Team.json",
+   "encoded_path": "Extensions/truyenchu/hongtrateam.com/Hong_Tra_Team.json.mahoa.txt",
+   "method": "text",
+   "size_source": 351,
+   "size_encoded": 1190,
+   "sha256": "7a2e55dc7f5179e509a6dcd938e3e9b67a059fa4fe6d598e3851bd0713545c0a",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/hongtrateam.com/Hong_Tra_Team.zip",
+   "encoded_path": "Extensions/truyenchu/hongtrateam.com/Hong_Tra_Team.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 312142,
+   "size_encoded": 998856,
+   "sha256": "15af720641be38b337222ff7ca10c144bdbef65a398ce291050247e77cb643cf",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/StorySources/isach.info/iSach.json",
+   "encoded_path": "Extensions/truyenchu/isach.info/iSach.json.mahoa.txt",
+   "method": "text",
+   "size_source": 304,
+   "size_encoded": 1022,
+   "sha256": "1b9a5bff3c343e61186bcdecbbcc1b9f2860b95eaf6429d29db100b282e524a5",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/isach.info/iSach.zip",
+   "encoded_path": "Extensions/truyenchu/isach.info/iSach.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 14513,
+   "size_encoded": 46442,
+   "sha256": "15417ee54c96f09afae2ddd425e841874926dcaf314e916ba2c80d853292ae4f",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/StorySources/luvevalandn2.co/Luvevaland.json",
+   "encoded_path": "Extensions/truyenchu/luvevalandn2.co/Luvevaland.json.mahoa.txt",
+   "method": "text",
+   "size_source": 339,
+   "size_encoded": 1168,
+   "sha256": "5cf0ec4d2b7aa4173c79e4ad27b65fa8a2637318ab3e1796fd38b393e3634923",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/luvevalandn2.co/Luvevaland.zip",
+   "encoded_path": "Extensions/truyenchu/luvevalandn2.co/Luvevaland.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 14567,
+   "size_encoded": 46616,
+   "sha256": "8464f3bffcdf77b0603e6f1c657d94bb0357949b8dd9733d9d7a5b25b459efd6",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/StorySources/metruyenchu.com.vn [Meo]/MeTruyenChu.json",
+   "encoded_path": "Extensions/truyenchu/metruyenchu.com.vn [Meo]/MeTruyenChu.json.mahoa.txt",
+   "method": "text",
+   "size_source": 370,
+   "size_encoded": 1275,
+   "sha256": "86308089faae400c43fcd569b328cba55961d00a9fd58ab69e23f1c013f9f691",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/metruyenchu.com.vn [Meo]/MeTruyenChu.zip",
+   "encoded_path": "Extensions/truyenchu/metruyenchu.com.vn [Meo]/MeTruyenChu.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 24659,
+   "size_encoded": 78910,
+   "sha256": "a6840deeef8890e94bf4a9e85ac2c7a163b82bc5b62a53141188f2837db2a167",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyenchu/metruyencv.com/TruyệnCV.json",
+   "encoded_path": "Extensions/truyenchu/metruyencv.com/TruyệnCV.json.mahoa.txt",
+   "method": "text",
+   "size_source": 375,
+   "size_encoded": 1249,
+   "sha256": "cea9007fe38cdefa6f545f7fd7a818a737aa54760282e03817a3029a3bb66346",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/metruyencv.com/TruyệnCV.zip",
+   "encoded_path": "Extensions/truyenchu/metruyencv.com/TruyệnCV.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 19346,
+   "size_encoded": 61908,
+   "sha256": "f3e8f20713e5d0b04500998ba87df1e7a5c93b0c6bd1b9d35825cd1f53087c68",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/StorySources/metruyensangtac.vn/MeTruyenSangTac.json",
+   "encoded_path": "Extensions/truyenchu/metruyensangtac.vn/MeTruyenSangTac.json.mahoa.txt",
+   "method": "text",
+   "size_source": 368,
+   "size_encoded": 1278,
+   "sha256": "f7de526d71024de0ffb15139f8167fa8f12e06fb8a303491b83ecb4a7558fb66",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/metruyensangtac.vn/MeTruyenSangTac.zip",
+   "encoded_path": "Extensions/truyenchu/metruyensangtac.vn/MeTruyenSangTac.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 836756,
+   "size_encoded": 2677620,
+   "sha256": "728808862009bfd1d68dbe75478d630ed0728e82228c9f4fdd610231d5b6ef63",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/StorySources/mottruyen.app/Mọt_Truyện.json",
+   "encoded_path": "Extensions/truyenchu/mottruyen.app/Mọt_Truyện.json.mahoa.txt",
+   "method": "text",
+   "size_source": 361,
+   "size_encoded": 1190,
+   "sha256": "77d6d7f10b628e107df7ffd0a4100d75d2e95e96aa7a2d9014b852a7b76bb628",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/mottruyen.app/Mọt_Truyện.zip",
+   "encoded_path": "Extensions/truyenchu/mottruyen.app/Mọt_Truyện.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 32834,
+   "size_encoded": 105070,
+   "sha256": "1e19e7e3928be3975ce713e9144d3c72df3e24119916ed9041b2f4b8e7cdfb3f",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyenchu/muahecove.com/Mùa_Hè_Có_Ve.json",
+   "encoded_path": "Extensions/truyenchu/muahecove.com/Mùa_Hè_Có_Ve.json.mahoa.txt",
+   "method": "text",
+   "size_source": 396,
+   "size_encoded": 1297,
+   "sha256": "272535c3252f86dc076d174641b51fadfc6f4c22b5c42073cf567521a3d1f085",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/muahecove.com/Mùa_Hè_Có_Ve.zip",
+   "encoded_path": "Extensions/truyenchu/muahecove.com/Mùa_Hè_Có_Ve.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 73907,
+   "size_encoded": 236504,
+   "sha256": "a2c5151b97400d50065731cff365da93386712780df210cfdfc2aad86ed50659",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/StorySources/sitruyencv.com [ivanzzz]/Si_Truyện_CV.json",
+   "encoded_path": "Extensions/truyenchu/sitruyencv.com [ivanzzz]/Si_Truyện_CV.json.mahoa.txt",
+   "method": "text",
+   "size_source": 385,
+   "size_encoded": 1295,
+   "sha256": "91e35ef2f78ba4d401d7f88341346156ec9f0618746a3ef898fd6072fe49fd42",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/sitruyencv.com [ivanzzz]/Si_Truyện_CV.zip",
+   "encoded_path": "Extensions/truyenchu/sitruyencv.com [ivanzzz]/Si_Truyện_CV.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26673,
+   "size_encoded": 85354,
+   "sha256": "71f41e25ba79cb9fa96e42e8567a8f57a887c7aaa53c9076e7c72374cff4ed7e",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/StorySources/sstruyen.pics/nTruyen.json",
+   "encoded_path": "Extensions/truyenchu/sstruyen.pics/nTruyen.json.mahoa.txt",
+   "method": "text",
+   "size_source": 321,
+   "size_encoded": 1090,
+   "sha256": "c77949beafe9f9f3ed3ff1bbb0b50a9123a26b2965cf843862885fd45cf45a9a",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/sstruyen.pics/nTruyen.zip",
+   "encoded_path": "Extensions/truyenchu/sstruyen.pics/nTruyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 13833,
+   "size_encoded": 44266,
+   "sha256": "cdf40c1b6058602ee09ddd84e2b0301e7b3afce017e3d848e8e97852316b476f",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/StorySources/storya.click/Storya.json",
+   "encoded_path": "Extensions/truyenchu/storya.click/Storya.json.mahoa.txt",
+   "method": "text",
+   "size_source": 314,
+   "size_encoded": 1062,
+   "sha256": "02c4670bac0ec5f4b2e46655837df0061a1aaf9f20c25959652319f64ae4d413",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/storya.click/Storya.zip",
+   "encoded_path": "Extensions/truyenchu/storya.click/Storya.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 197250,
+   "size_encoded": 631200,
+   "sha256": "2b7867bcf95ca1024d43530bafb38c209eb18c29e703b493c9d9f98d563feadd",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyenchu/tangthuvien.org/Tàng_Thư_Viện_ORG.json",
+   "encoded_path": "Extensions/truyenchu/tangthuvien.org/Tàng_Thư_Viện_ORG.json.mahoa.txt",
+   "method": "text",
+   "size_source": 432,
+   "size_encoded": 1421,
+   "sha256": "6e86d05ee9d0b4847a849fe84b47ca6cb85a2ad81cabb4e9f0f4d2eb31813e45",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/tangthuvien.org/Tàng_Thư_Viện_ORG.zip",
+   "encoded_path": "Extensions/truyenchu/tangthuvien.org/Tàng_Thư_Viện_ORG.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 66557,
+   "size_encoded": 212984,
+   "sha256": "96e5af2d5db3a90d094413c9fdc7e220e8441a46c0c3ba7924ce4a55bfb8f690",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenc.com/TruyenC.json",
+   "encoded_path": "Extensions/truyenchu/truyenc.com/TruyenC.json.mahoa.txt",
+   "method": "text",
+   "size_source": 315,
+   "size_encoded": 1066,
+   "sha256": "14b5105b10fef5c3d8479f9a739e494038fb122264b7873b1469b76b3b580e12",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenc.com/TruyenC.zip",
+   "encoded_path": "Extensions/truyenchu/truyenc.com/TruyenC.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 14698,
+   "size_encoded": 47034,
+   "sha256": "ed286c44fc81c484087ce2427d5272c43ad9e94f6a8f6d84591839f19f84a4cd",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenchu.net/TruyenChu.json",
+   "encoded_path": "Extensions/truyenchu/truyenchu.net/TruyenChu.json.mahoa.txt",
+   "method": "text",
+   "size_source": 329,
+   "size_encoded": 1122,
+   "sha256": "99a522c7574675b62791c4398603d64881cd0503c14b31741a1a1c2512bd0a32",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenchu.net/TruyenChu.zip",
+   "encoded_path": "Extensions/truyenchu/truyenchu.net/TruyenChu.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 12584,
+   "size_encoded": 40270,
+   "sha256": "d97d49323ceec79f81ea1016f024fb1e5eddc02d64b05b84ee4367d239703016",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyenchu/truyencv.io/Truyện_CV_.io.json",
+   "encoded_path": "Extensions/truyenchu/truyencv.io/Truyện_CV_.io.json.mahoa.txt",
+   "method": "text",
+   "size_source": 389,
+   "size_encoded": 1273,
+   "sha256": "35c7fcb169dbe44aecb999a12a4e3f79d8e69900563fd9d385a30c9d31fa0faf",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/truyencv.io/Truyện_CV_.io.zip",
+   "encoded_path": "Extensions/truyenchu/truyencv.io/Truyện_CV_.io.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 29145,
+   "size_encoded": 93264,
+   "sha256": "28badd6c9177d1904604a71e1b5e105260ccfa7ba254a25f378516ddbebd7aa6",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/StorySources/truyendexuat.com/Truyện_Zhihu_Tổng_Hợp.json",
+   "encoded_path": "Extensions/truyenchu/truyendexuat.com/Truyện_Zhihu_Tổng_Hợp.json.mahoa.txt",
+   "method": "text",
+   "size_source": 432,
+   "size_encoded": 1428,
+   "sha256": "f60355e2211b97324e5a151e0f3902471fea6819290bebda36fc6b4e49f4ec15",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/truyendexuat.com/Truyện_Zhihu_Tổng_Hợp.zip",
+   "encoded_path": "Extensions/truyenchu/truyendexuat.com/Truyện_Zhihu_Tổng_Hợp.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 548552,
+   "size_encoded": 1755368,
+   "sha256": "80e51d656ba4cfa7d039556ccd1b8334935cd94fd3b3adeb94cf3f3b91a3a5f4",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyenchu/truyendich.space/TruyenDich.AI.json",
+   "encoded_path": "Extensions/truyenchu/truyendich.space/TruyenDich.AI.json.mahoa.txt",
+   "method": "text",
+   "size_source": 382,
+   "size_encoded": 1299,
+   "sha256": "d0b3fe01a7ed7d7ec38a86a86c0cb9ef299b2dc92d35438ebdef626851013e06",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/truyendich.space/TruyenDich.AI.zip",
+   "encoded_path": "Extensions/truyenchu/truyendich.space/TruyenDich.AI.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31975,
+   "size_encoded": 102320,
+   "sha256": "bd32293992c8604e0c6166380d6c436b0ee2f571f948541072b3ae2eb644b41b",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/StorySources/truyendich.vn/truyendich.vn.json",
+   "encoded_path": "Extensions/truyenchu/truyendich.vn/truyendich.vn.json.mahoa.txt",
+   "method": "text",
+   "size_source": 345,
+   "size_encoded": 1178,
+   "sha256": "40d9c342683c66f5aef48c6988f8acb2a0af75161ba12ea084097e6b43fde878",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/truyendich.vn/truyendich.vn.zip",
+   "encoded_path": "Extensions/truyenchu/truyendich.vn/truyendich.vn.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 12553,
+   "size_encoded": 40170,
+   "sha256": "d93ca7d45a0ae0b90753564fb41672b398e0f83a7ba8ed369e4648350ad0c9aa",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/StorySources/truyendichai.top/Truyện_Dịch_AI.json",
+   "encoded_path": "Extensions/truyenchu/truyendichai.top/Truyện_Dịch_AI.json.mahoa.txt",
+   "method": "text",
+   "size_source": 386,
+   "size_encoded": 1280,
+   "sha256": "ae5b4ef349232590ef0e6506039e79a97a9bf0c20c8df110f1955fc8a983621d",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/truyendichai.top/Truyện_Dịch_AI.zip",
+   "encoded_path": "Extensions/truyenchu/truyendichai.top/Truyện_Dịch_AI.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 14280,
+   "size_encoded": 45696,
+   "sha256": "3f6abea4527d0463e544531b7afebf68585e14c15246b700649faccca667fc06",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenfull.live [vBook]/Truyện_Full.json",
+   "encoded_path": "Extensions/truyenchu/truyenfull.live [vBook]/Truyện_Full.json.mahoa.txt",
+   "method": "text",
+   "size_source": 379,
+   "size_encoded": 1283,
+   "sha256": "d7df54e951116370e001b856afc703e2a956a897b908ef9fba6c05d99342fe92",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenfull.live [vBook]/Truyện_Full.zip",
+   "encoded_path": "Extensions/truyenchu/truyenfull.live [vBook]/Truyện_Full.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 9104,
+   "size_encoded": 29134,
+   "sha256": "a99a8b9e8179719428301fb84132b560894af5e7d5cf2bc124d9195304b8fb19",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenhay.com/TruyenHayVN.json",
+   "encoded_path": "Extensions/truyenchu/truyenhay.com/TruyenHayVN.json.mahoa.txt",
+   "method": "text",
+   "size_source": 337,
+   "size_encoded": 1154,
+   "sha256": "37367ec89b745fc635cb547938a31633914bed55be4d1c2df0af35e8125241b6",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenhay.com/TruyenHayVN.zip",
+   "encoded_path": "Extensions/truyenchu/truyenhay.com/TruyenHayVN.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 10035,
+   "size_encoded": 32112,
+   "sha256": "4ec034502345e04fce3883064e66b63ce30b3cfec2ff7b6822172007320392aa",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenhoan.com [ivanzzz]/Truyen_Hoan.json",
+   "encoded_path": "Extensions/truyenchu/truyenhoan.com [ivanzzz]/Truyen_Hoan.json.mahoa.txt",
+   "method": "text",
+   "size_source": 367,
+   "size_encoded": 1257,
+   "sha256": "e68bd19a77eccc245c1893ce7151e0c5eb91a1418d9e12ba8bbaff2598a3ede6",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenhoan.com [ivanzzz]/Truyen_Hoan.zip",
+   "encoded_path": "Extensions/truyenchu/truyenhoan.com [ivanzzz]/Truyen_Hoan.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 13453,
+   "size_encoded": 43050,
+   "sha256": "de9aeb5e00c47eb03f786fcc2795228c775c45175e495250fa35f98eca08e0d4",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenmo.one/Truyện_Mơ.json",
+   "encoded_path": "Extensions/truyenchu/truyenmo.one/Truyện_Mơ.json.mahoa.txt",
+   "method": "text",
+   "size_source": 348,
+   "size_encoded": 1152,
+   "sha256": "88a66d31758d60c6127014f619f1245d62bb00d1a94f28579568f8e164469401",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenmo.one/Truyện_Mơ.zip",
+   "encoded_path": "Extensions/truyenchu/truyenmo.one/Truyện_Mơ.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31392,
+   "size_encoded": 100456,
+   "sha256": "da4d61e99d725d387baca30432c3130efd9376baa7ebb76a2bff3e27fcf0bee3",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyenchu/truyenwikidich.com/APP_Wikidich.json",
+   "encoded_path": "Extensions/truyenchu/truyenwikidich.com/APP_Wikidich.json.mahoa.txt",
+   "method": "text",
+   "size_source": 393,
+   "size_encoded": 1331,
+   "sha256": "e04ed45a3ec47722a8c61de5fc0e751966cc7d016207df20504563ffe262b345",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/truyenwikidich.com/APP_Wikidich.zip",
+   "encoded_path": "Extensions/truyenchu/truyenwikidich.com/APP_Wikidich.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 33922,
+   "size_encoded": 108552,
+   "sha256": "2a7cbf7ecf79458728cd2feb810bc227b0256d57fcce19b4ba8d7735ab039bb2",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenyy.co/TruyenYY.json",
+   "encoded_path": "Extensions/truyenchu/truyenyy.co/TruyenYY.json.mahoa.txt",
+   "method": "text",
+   "size_source": 319,
+   "size_encoded": 1082,
+   "sha256": "491ccc7f71342d1d4e67c905915db33d7924bbebd019c05e382701ee16f4c636",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/truyenyy.co/TruyenYY.zip",
+   "encoded_path": "Extensions/truyenchu/truyenyy.co/TruyenYY.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 38927,
+   "size_encoded": 124568,
+   "sha256": "4a6f1aae335c9e8535b596eda13b80b8e7f64c52c94987c886a93ae2b9b46c64",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/StorySources/tvtruyen.com/TVTruyen.json",
+   "encoded_path": "Extensions/truyenchu/tvtruyen.com/TVTruyen.json.mahoa.txt",
+   "method": "text",
+   "size_source": 326,
+   "size_encoded": 1108,
+   "sha256": "939c1d8f8ac97044e92eda85b0d0b0d510255069f10dcbfeea003300b3f44f3e",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/tvtruyen.com/TVTruyen.zip",
+   "encoded_path": "Extensions/truyenchu/tvtruyen.com/TVTruyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 12999,
+   "size_encoded": 41598,
+   "sha256": "eb02b11c090151d7a80675c9137acc17c4e4d16e80eff0e9a66450dae6877011",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/StorySources/valvrareteam.net [ivanzzz]/Valvrareteam.json",
+   "encoded_path": "Extensions/truyenchu/valvrareteam.net [ivanzzz]/Valvrareteam.json.mahoa.txt",
+   "method": "text",
+   "size_source": 377,
+   "size_encoded": 1307,
+   "sha256": "335bcfcb4e8f3a843eec3543f19107229c550e80818da9a3f7d715baa947d648",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/valvrareteam.net [ivanzzz]/Valvrareteam.zip",
+   "encoded_path": "Extensions/truyenchu/valvrareteam.net [ivanzzz]/Valvrareteam.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 389920,
+   "size_encoded": 1247744,
+   "sha256": "6d26bec678ef219c1b27daffada8016285353e15f2e7b62cf9ebdcdf16fb9ec1",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/StorySources/vip.audiotruyenfull.org/Audio_Truyện_Full.json",
+   "encoded_path": "Extensions/truyenchu/vip.audiotruyenfull.org/Audio_Truyện_Full.json.mahoa.txt",
+   "method": "text",
+   "size_source": 405,
+   "size_encoded": 1376,
+   "sha256": "ac4a60c90de77925251453d0c8d3d1593ecffbc910abc4acb0e9b18c8438b43a",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/vip.audiotruyenfull.org/Audio_Truyện_Full.zip",
+   "encoded_path": "Extensions/truyenchu/vip.audiotruyenfull.org/Audio_Truyện_Full.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 15478,
+   "size_encoded": 49530,
+   "sha256": "3011cd6aeedaec7d8ec2c2829204acba0926b5705c6156dee92e5d94c13c5e28",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/StorySources/vivutruyen.net/Vivu_Truyện.json",
+   "encoded_path": "Extensions/truyenchu/vivutruyen.net/Vivu_Truyện.json.mahoa.txt",
+   "method": "text",
+   "size_source": 355,
+   "size_encoded": 1190,
+   "sha256": "2310cb2b664cd584010b57bde0576647b5bf37b65e6a4db1d5e928775394be6a",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/vivutruyen.net/Vivu_Truyện.zip",
+   "encoded_path": "Extensions/truyenchu/vivutruyen.net/Vivu_Truyện.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 11196,
+   "size_encoded": 35828,
+   "sha256": "63c0833b1b49098606b5a5ff26b6c590d680e670fec884ff9867f8555281a6a0",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/StorySources/vnthuquan.org/Việt_Nam_Thư_Quán.json",
+   "encoded_path": "Extensions/truyenchu/vnthuquan.org/Việt_Nam_Thư_Quán.json.mahoa.txt",
+   "method": "text",
+   "size_source": 392,
+   "size_encoded": 1294,
+   "sha256": "77e6eedf901d97faeccf16b12bf6cbf6ac53816437abf4280bac1b341714bb41",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/vnthuquan.org/Việt_Nam_Thư_Quán.zip",
+   "encoded_path": "Extensions/truyenchu/vnthuquan.org/Việt_Nam_Thư_Quán.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 40329,
+   "size_encoded": 129054,
+   "sha256": "40b64ec944cde9fdb212fd4c08fc0357d4ca09e7b3114b377dca49d19d0b6beb",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/StorySources/wattpad.com [QuocBao]/Wattpad.json",
+   "encoded_path": "Extensions/truyenchu/wattpad.com [QuocBao]/Wattpad.json.mahoa.txt",
+   "method": "text",
+   "size_source": 346,
+   "size_encoded": 1181,
+   "sha256": "1daf794ce8ce81d4126bce53a5442c68d902623b88bb0d6c9b6112271a690766",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/wattpad.com [QuocBao]/Wattpad.zip",
+   "encoded_path": "Extensions/truyenchu/wattpad.com [QuocBao]/Wattpad.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 39424,
+   "size_encoded": 126158,
+   "sha256": "66c3c81fb33eb031b94901c6fa004a133a8c78a1e0835b400e5c148c177496ab",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/StorySources/xalosach.com/Xa_Lộ_Sách.json",
+   "encoded_path": "Extensions/truyenchu/xalosach.com/Xa_Lộ_Sách.json.mahoa.txt",
+   "method": "text",
+   "size_source": 352,
+   "size_encoded": 1158,
+   "sha256": "d99d88afb132152ac5ffc3d85a151c5c91a783f903ae22594dd12f71aaa795ae",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/xalosach.com/Xa_Lộ_Sách.zip",
+   "encoded_path": "Extensions/truyenchu/xalosach.com/Xa_Lộ_Sách.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 13585,
+   "size_encoded": 43472,
+   "sha256": "45545f3b94b4568427f13a2359b7fc7232e99311990a4fac5604051aa2877a44",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/Utilities/.keep",
+   "encoded_path": "Extensions/moduleext/.keep.mahoa.txt",
+   "method": "text",
+   "size_source": 0,
+   "size_encoded": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.json",
+   "encoded_path": "Extensions/truyenchu/Kho Truyện NovelBook/KhoTruyenNovelBook.json.mahoa.txt",
+   "method": "text",
+   "size_source": 440,
+   "size_encoded": 1530,
+   "sha256": "7ab25667ccbf0ce11ec8748a2d8c8d0ad95af6f6b84df43a8f977904ead90c8c",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/engineTTS/bing/tts_bing.zip",
+   "encoded_path": "Extensions/engineTTS/bing/tts_bing.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 14755,
+   "size_encoded": 47216,
+   "sha256": "cfda4b9366546f256c10a86b2aabd1107f7c60f159052baaf062849fb3579a81",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/engineTTS/bing/tts_bing.json",
+   "encoded_path": "Extensions/engineTTS/bing/tts_bing.json.mahoa.txt",
+   "method": "text",
+   "size_source": 346,
+   "size_encoded": 1153,
+   "sha256": "9af323cd5c5bbfea1d724ece6d27a42e20f8764bc731799b0f4398f6d0fa62d3",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/engineTTS/capcut/tts_capcut.zip",
+   "encoded_path": "Extensions/engineTTS/capcut/tts_capcut.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 11253,
+   "size_encoded": 36010,
+   "sha256": "402a3fd5b76c421b8fb13104c3d738a88f7f0f9592233d26392f6ea7cad02cc0",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/engineTTS/capcut/tts_capcut.json",
+   "encoded_path": "Extensions/engineTTS/capcut/tts_capcut.json.mahoa.txt",
+   "method": "text",
+   "size_source": 410,
+   "size_encoded": 1349,
+   "sha256": "57f9f9bae362a26bb091f62592349a9aa824578e365731688ee8254aa3b314db",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/engineTTS/gemini/tts_gemini.zip",
+   "encoded_path": "Extensions/engineTTS/gemini/tts_gemini.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 20088,
+   "size_encoded": 64282,
+   "sha256": "e1a43918390234ca4c1f1262b8796e36f9d7c46a227a540210548039a90b021c",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/engineTTS/gemini/tts_gemini.json",
+   "encoded_path": "Extensions/engineTTS/gemini/tts_gemini.json.mahoa.txt",
+   "method": "text",
+   "size_source": 406,
+   "size_encoded": 1355,
+   "sha256": "ca1cd1a53daf625c815f14cd4279abd4f9dd2e96fba1f8da8997cecfc2eeb2f7",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/engineTTS/google/tts_google.zip",
+   "encoded_path": "Extensions/engineTTS/google/tts_google.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 19932,
+   "size_encoded": 63784,
+   "sha256": "940566887b0b84a5a92eca368d6d0734ec7a05fcd77d09281b7706450e9864f5",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/engineTTS/google/tts_google.json",
+   "encoded_path": "Extensions/engineTTS/google/tts_google.json.mahoa.txt",
+   "method": "text",
+   "size_source": 403,
+   "size_encoded": 1333,
+   "sha256": "f2ea565b2314ad40aa35149f55fdf25cb82f20c2df018b8b76726ed91457ea0b",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/engineTTS/openai/tts_openai.zip",
+   "encoded_path": "Extensions/engineTTS/openai/tts_openai.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 16590,
+   "size_encoded": 53088,
+   "sha256": "00228ccd14e004c602590f94d07509b8e89e16452b0eee5794147e1d029e792c",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/engineTTS/openai/tts_openai.json",
+   "encoded_path": "Extensions/engineTTS/openai/tts_openai.json.mahoa.txt",
+   "method": "text",
+   "size_source": 356,
+   "size_encoded": 1193,
+   "sha256": "e95f97a7ce6f18bae02b57b97b5d61689dd4d7183f09a7b27ffc1d1d1f7b782d",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/engineTTS/tiktok/tts_tiktok.zip",
+   "encoded_path": "Extensions/engineTTS/tiktok/tts_tiktok.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 10175,
+   "size_encoded": 32560,
+   "sha256": "d307efa2d501cd5a8e689be1c7c42c7fd1a717db02d8d68782cc03eb6ae6c1a1",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/engineTTS/tiktok/tts_tiktok.json",
+   "encoded_path": "Extensions/engineTTS/tiktok/tts_tiktok.json.mahoa.txt",
+   "method": "text",
+   "size_source": 349,
+   "size_encoded": 1167,
+   "sha256": "bfdf3952f6e2e3e0bfa1a90561a34b2334437dac9cc0e88f76c5878c1c0017bd",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/engineTTS/tiktok_nologin/tts_tiktok_nologin.zip",
+   "encoded_path": "Extensions/engineTTS/tiktok_nologin/tts_tiktok_nologin.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 10052,
+   "size_encoded": 32168,
+   "sha256": "0debf778496b0392e35e7c0176717869b075934761229679dfe95ac345a99e59",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/engineTTS/tiktok_nologin/tts_tiktok_nologin.json",
+   "encoded_path": "Extensions/engineTTS/tiktok_nologin/tts_tiktok_nologin.json.mahoa.txt",
+   "method": "text",
+   "size_source": 385,
+   "size_encoded": 1303,
+   "sha256": "f4834c5e2d576bc085553505fa3dcf848e99b587e6849d38f0afc71a50b4199b",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/engineTTS/zalo/tts_zalo.zip",
+   "encoded_path": "Extensions/engineTTS/zalo/tts_zalo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 21455,
+   "size_encoded": 68656,
+   "sha256": "ebe11795903b32d6025caa1ab6531799ffe50dca9b02b11527f1520f24a9c84d",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/engineTTS/zalo/tts_zalo.json",
+   "encoded_path": "Extensions/engineTTS/zalo/tts_zalo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 340,
+   "size_encoded": 1125,
+   "sha256": "aae0dba7176c0504e7cd20fb857104bad901dbc694a5b7c62bf8e4dc9d84db18",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyenvn.my/TruyenVN.zip",
+   "encoded_path": "Extensions/truyentranh/truyenvn.my/TruyenVN.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 37723,
+   "size_encoded": 120714,
+   "sha256": "2a46bb093b3ef47e3653474d0400869cfcae1a6723a018f6833f084797bfdace",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyenvn.my/TruyenVN.json",
+   "encoded_path": "Extensions/truyentranh/truyenvn.my/TruyenVN.json.mahoa.txt",
+   "method": "text",
+   "size_source": 354,
+   "size_encoded": 1195,
+   "sha256": "b188691a0f1872d467f7eaab54422ab70bc90a95ab2cfbef6d1fbbc8c68cb981",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/mato.suicaodex.com/MatoDex.zip",
+   "encoded_path": "Extensions/truyentranh/mato.suicaodex.com/MatoDex.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 13246,
+   "size_encoded": 42388,
+   "sha256": "574cef43a2c7928cda674bf063d888aac46a062163fe76cec58ea2cb5ed965cc",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/truyentranh/mato.suicaodex.com/MatoDex.json",
+   "encoded_path": "Extensions/truyentranh/mato.suicaodex.com/MatoDex.json.mahoa.txt",
+   "method": "text",
+   "size_source": 371,
+   "size_encoded": 1257,
+   "sha256": "0d6d27a4c7d1e06a3953b1c83a6b5abe3e3742304c96b5a89e74cc2f7dc7bded",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyengg.com/Truy_n_GG.zip",
+   "encoded_path": "Extensions/truyentranh/truyengg.com/Truy_n_GG.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 9495,
+   "size_encoded": 30384,
+   "sha256": "b448aea7930c545af193a1796e18e63befc4634a54df8f4150086e17084584f5",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyengg.com/Truy_n_GG.json",
+   "encoded_path": "Extensions/truyentranh/truyengg.com/Truy_n_GG.json.mahoa.txt",
+   "method": "text",
+   "size_source": 365,
+   "size_encoded": 1209,
+   "sha256": "605ebc845a1282c7706d1ee25ed6a89ed161cf74975a35cfa9f9dfcd4fc71e75",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/manhuavn.top/ManhuaVN_Free.zip",
+   "encoded_path": "Extensions/truyentranh/manhuavn.top/ManhuaVN_Free.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 16138,
+   "size_encoded": 51642,
+   "sha256": "1d4a9751aa491be43c0c1ea7b20e6430cb2b001558db3f59886bba8954df348f",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/truyentranh/manhuavn.top/ManhuaVN_Free.json",
+   "encoded_path": "Extensions/truyentranh/manhuavn.top/ManhuaVN_Free.json.mahoa.txt",
+   "method": "text",
+   "size_source": 381,
+   "size_encoded": 1285,
+   "sha256": "828d5d76a62dc0d1180a7fb0c9a784718305a395739f929f2ee2b5d78d82e914",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.zip",
+   "encoded_path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 62282,
+   "size_encoded": 199304,
+   "sha256": "70a044f4481594a6a062028628ddcc90e3f59c409c17c51ec7e52742fc967e3e",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.json",
+   "encoded_path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.json.mahoa.txt",
+   "method": "text",
+   "size_source": 382,
+   "size_encoded": 1235,
+   "sha256": "841e1795c79eefc32bf66877df2543fca3230b8ca7e41adbfe264b7d4adb0223",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.zip",
+   "encoded_path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 8200,
+   "size_encoded": 26240,
+   "sha256": "2c25044f09cac8046920e68c73bcf376e87762333d572102436fee1e0d43aefb",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.json",
+   "encoded_path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.json.mahoa.txt",
+   "method": "text",
+   "size_source": 383,
+   "size_encoded": 1281,
+   "sha256": "ee85a3739fad6e9d9d6ae261b1abf84431caa1b59e562cf9d2947545365fc5cc",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.zip",
+   "encoded_path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 20135,
+   "size_encoded": 64432,
+   "sha256": "72478ce5c7750d729ed182161cb34ac1b33fdb725096877ca08197f013c06702",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.json",
+   "encoded_path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.json.mahoa.txt",
+   "method": "text",
+   "size_source": 395,
+   "size_encoded": 1332,
+   "sha256": "b7cba82c6cc9aad043c9d7992a20c1d487b3cb0628b1fd5e436b3ef7b6557948",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/qadcuteo.cc/QA_C.zip",
+   "encoded_path": "Extensions/truyentranh/qadcuteo.cc/QA_C.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 61741,
+   "size_encoded": 197572,
+   "sha256": "935254102c5717a9cc7c3cd1d4008e187964114dcab5fc345edae8daab7ba999",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/truyentranh/qadcuteo.cc/QA_C.json",
+   "encoded_path": "Extensions/truyentranh/qadcuteo.cc/QA_C.json.mahoa.txt",
+   "method": "text",
+   "size_source": 341,
+   "size_encoded": 1129,
+   "sha256": "84914312f40fb8a3710537ef4a56444b412e85e9ab5ef3c9a158f604aed51b5c",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/teamsany.com/Sany_Team.zip",
+   "encoded_path": "Extensions/truyentranh/teamsany.com/Sany_Team.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 390403,
+   "size_encoded": 1249290,
+   "sha256": "20e334d0e5527959355cbcfa9fb1e1ee4cb09b56ef29946a4c7dbdaf9aaa0488",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/truyentranh/teamsany.com/Sany_Team.json",
+   "encoded_path": "Extensions/truyentranh/teamsany.com/Sany_Team.json.mahoa.txt",
+   "method": "text",
+   "size_source": 362,
+   "size_encoded": 1215,
+   "sha256": "c35059aabf382ed711789af5e0548ad64f9ce1a0f625d6d78bb4aa13d15c96de",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/goctruyentranhvui17.com/goctruyentranhvui17.zip",
+   "encoded_path": "Extensions/truyentranh/goctruyentranhvui17.com/goctruyentranhvui17.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 32785,
+   "size_encoded": 104912,
+   "sha256": "0b79a6b945cfa0cc2a125ea6eb41d1f38bd074b50c16df7fe6a06db1121fcacc",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyentranh/goctruyentranhvui17.com/goctruyentranhvui17.json",
+   "encoded_path": "Extensions/truyentranh/goctruyentranhvui17.com/goctruyentranhvui17.json.mahoa.txt",
+   "method": "text",
+   "size_source": 442,
+   "size_encoded": 1571,
+   "sha256": "9b9891abea8d6f8d9a98aae47ac140dc09ab5b36b88de905bb8ed726f0f62753",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.zip",
+   "encoded_path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 50888,
+   "size_encoded": 162842,
+   "sha256": "c841df852e702a4450999528b8cb7e250c6d17ceb9d8be539c1b23e63024575b",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.json",
+   "encoded_path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.json.mahoa.txt",
+   "method": "text",
+   "size_source": 386,
+   "size_encoded": 1349,
+   "sha256": "49098a425745a83c1980511e0106f3aaf1b9792304300f2a446ccfa99dcfbcdd",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.zip",
+   "encoded_path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 116778,
+   "size_encoded": 373690,
+   "sha256": "636f3decedfc863d31f7994475981ab210a174e1824440fa031b41a31efb974b",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.json",
+   "encoded_path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.json.mahoa.txt",
+   "method": "text",
+   "size_source": 377,
+   "size_encoded": 1283,
+   "sha256": "8ed51a25a4981c83063c47d5287990bbb0886d97c6198fd39f7ec0baa1ffcce5",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/umetruyenz.org/U_M_Truy_n.zip",
+   "encoded_path": "Extensions/truyentranh/umetruyenz.org/U_M_Truy_n.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 20243,
+   "size_encoded": 64778,
+   "sha256": "01c0b46991d8a1d1ac6c279852d8bdd545ad82a748b0803b7d3cd19e7fbb4a71",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/truyentranh/umetruyenz.org/U_M_Truy_n.json",
+   "encoded_path": "Extensions/truyentranh/umetruyenz.org/U_M_Truy_n.json.mahoa.txt",
+   "method": "text",
+   "size_source": 380,
+   "size_encoded": 1249,
+   "sha256": "0605c4059175f541703ad076ed6b0bd73cfdda63aba5674067df6d404ba50a8f",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/moetruyen.net/MoeTruyen.zip",
+   "encoded_path": "Extensions/truyentranh/moetruyen.net/MoeTruyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 34110,
+   "size_encoded": 109152,
+   "sha256": "65791ecae4ec31ab68cb570dc2dae0dbdc43710bb9be0a7c5b317a6cc969331e",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyentranh/moetruyen.net/MoeTruyen.json",
+   "encoded_path": "Extensions/truyentranh/moetruyen.net/MoeTruyen.json.mahoa.txt",
+   "method": "text",
+   "size_source": 361,
+   "size_encoded": 1223,
+   "sha256": "5e09652f40cc89d3db922efeeb09aac25418d117d5b164deb7b3c15277b9f70d",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/luottruyen22.com/LuotTruyen.zip",
+   "encoded_path": "Extensions/truyentranh/luottruyen22.com/LuotTruyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 15389,
+   "size_encoded": 49246,
+   "sha256": "e1baed85c1d5e0ac5cf3243da6884fa4cf2cb16d0412ea23da0a0ee19bc7bd62",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyentranh/luottruyen22.com/LuotTruyen.json",
+   "encoded_path": "Extensions/truyentranh/luottruyen22.com/LuotTruyen.json.mahoa.txt",
+   "method": "text",
+   "size_source": 377,
+   "size_encoded": 1299,
+   "sha256": "b1e42b8a9a1b99269a03898a31522a43bca6d7071209fe6b635f268a0793c31c",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/mangaball.net/MangaBall.zip",
+   "encoded_path": "Extensions/truyentranh/mangaball.net/MangaBall.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 672076,
+   "size_encoded": 2150644,
+   "sha256": "72716c2cfc849a7e542229b08774ea61e972b572b30a86f56f391189667a3a88",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/truyentranh/mangaball.net/MangaBall.json",
+   "encoded_path": "Extensions/truyentranh/mangaball.net/MangaBall.json.mahoa.txt",
+   "method": "text",
+   "size_source": 364,
+   "size_encoded": 1235,
+   "sha256": "a4ee15759f3fa3b72eb3ebbf214a4e5a86ef1cae84f6b578c074033b084cd943",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/municipiodaboavista.com/municipiodaboavista.com.zip",
+   "encoded_path": "Extensions/truyentranh/municipiodaboavista.com/municipiodaboavista.com.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 9492,
+   "size_encoded": 30376,
+   "sha256": "a54e44b23ddaf85cd2b45fa5a081b0edfe3ec695eb5b73b9718196d22713cd3a",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyentranh/municipiodaboavista.com/municipiodaboavista.com.json",
+   "encoded_path": "Extensions/truyentranh/municipiodaboavista.com/municipiodaboavista.com.json.mahoa.txt",
+   "method": "text",
+   "size_source": 454,
+   "size_encoded": 1585,
+   "sha256": "4e62db342c4740dcbb8ef31a8e7101bf599d351df693812c11c07073c64cae72",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/otruyen.cc/OTruyen.zip",
+   "encoded_path": "Extensions/truyentranh/otruyen.cc/OTruyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 22604,
+   "size_encoded": 72334,
+   "sha256": "7cc294dddef0abee459b572779bb17ad0071a8812dabce65d8a7146727a53c10",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyentranh/otruyen.cc/OTruyen.json",
+   "encoded_path": "Extensions/truyentranh/otruyen.cc/OTruyen.json.mahoa.txt",
+   "method": "text",
+   "size_source": 347,
+   "size_encoded": 1167,
+   "sha256": "d29f4634538ce4829d58856b32b7eb7c54b115985b2e0ebd2a81baea856b4011",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyendex.cc/TruyenDex.zip",
+   "encoded_path": "Extensions/truyentranh/truyendex.cc/TruyenDex.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 13360,
+   "size_encoded": 42752,
+   "sha256": "781d20b8b49767b7a157088b6e112efc1ae399b41ff106075e9badeedcffe9fb",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyendex.cc/TruyenDex.json",
+   "encoded_path": "Extensions/truyentranh/truyendex.cc/TruyenDex.json.mahoa.txt",
+   "method": "text",
+   "size_source": 369,
+   "size_encoded": 1253,
+   "sha256": "52b2ddac041553199682ea0f2193a6798fbcb25e4468defebfc0abbace9d87aa",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.zip",
+   "encoded_path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 167609,
+   "size_encoded": 536350,
+   "sha256": "f4b160a02be66330850772780a956e981e5a29597742a5e44f235addf6db5549",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.json",
+   "encoded_path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.json.mahoa.txt",
+   "method": "text",
+   "size_source": 378,
+   "size_encoded": 1287,
+   "sha256": "838639d2e2b5fe6daf6c1781b6c75da79bbfb28a9c548719c40d0edfb64f07d0",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyenlh.com/Truy_n_Tranh_LH.zip",
+   "encoded_path": "Extensions/truyentranh/truyenlh.com/Truy_n_Tranh_LH.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 6859,
+   "size_encoded": 21950,
+   "sha256": "fea77ec8fe80fef296b771cb398ba5423a473b3e455ad0076ed60f818e7ef856",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyenlh.com/Truy_n_Tranh_LH.json",
+   "encoded_path": "Extensions/truyentranh/truyenlh.com/Truy_n_Tranh_LH.json.mahoa.txt",
+   "method": "text",
+   "size_source": 389,
+   "size_encoded": 1295,
+   "sha256": "94fef879343c66dab20d16e1bef264bcd488f881a4239169a47a32ba5629a4f1",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.zip",
+   "encoded_path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 95285,
+   "size_encoded": 304912,
+   "sha256": "6ed5fa764e0135ded4d099631e090a62905a34d4acce1857958adb9791142590",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.json",
+   "encoded_path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.json.mahoa.txt",
+   "method": "text",
+   "size_source": 376,
+   "size_encoded": 1233,
+   "sha256": "f9b6bfd35488009b96a953fccc975cbc47d52d748999746f7f85031bb7deb4d7",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/baotangtruyen32.top/B_o_T_ng_Truy_n.zip",
+   "encoded_path": "Extensions/truyentranh/baotangtruyen32.top/B_o_T_ng_Truy_n.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 22170,
+   "size_encoded": 70944,
+   "sha256": "4f4a305a78c402a8c98380d6f7ab8d4d9efd75dcb66a459bd20425a0cae0dea8",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyentranh/baotangtruyen32.top/B_o_T_ng_Truy_n.json",
+   "encoded_path": "Extensions/truyentranh/baotangtruyen32.top/B_o_T_ng_Truy_n.json.mahoa.txt",
+   "method": "text",
+   "size_source": 416,
+   "size_encoded": 1383,
+   "sha256": "0250603489147ce37305b65badd40febae4a19861a08b523866f639d9e04b7a2",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/lxmanga.my/LXManga.zip",
+   "encoded_path": "Extensions/truyentranh/lxmanga.my/LXManga.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 19022,
+   "size_encoded": 60872,
+   "sha256": "4f8c5885a7c2f3e9715ab9910a988601779e471d1c94cff1c708dce674fc4d78",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyentranh/lxmanga.my/LXManga.json",
+   "encoded_path": "Extensions/truyentranh/lxmanga.my/LXManga.json.mahoa.txt",
+   "method": "text",
+   "size_source": 348,
+   "size_encoded": 1169,
+   "sha256": "3c15113542d9fd154a08f84c1e28e4170d43ab3477212a1ee488f1b294951250",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyentuoitho.com/truyentuoitho.zip",
+   "encoded_path": "Extensions/truyentranh/truyentuoitho.com/truyentuoitho.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 127596,
+   "size_encoded": 408308,
+   "sha256": "146dc6ad22456dc1e8e199e535228ed46303b851c9d86922f1093801a65e95e1",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyentuoitho.com/truyentuoitho.json",
+   "encoded_path": "Extensions/truyentranh/truyentuoitho.com/truyentuoitho.json.mahoa.txt",
+   "method": "text",
+   "size_source": 393,
+   "size_encoded": 1349,
+   "sha256": "7b58d52842aeb16f4ae874401a10a1d72acfceb0f5053422a11c56d27cca0bec",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.zip",
+   "encoded_path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 89887,
+   "size_encoded": 287640,
+   "sha256": "d24d4fffd4307d4eb25773a4beae5b4cc1cd636fb36e8cddd3820e69826873c4",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.json",
+   "encoded_path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.json.mahoa.txt",
+   "method": "text",
+   "size_source": 417,
+   "size_encoded": 1431,
+   "sha256": "591f87699b6a3a64d7bc17241f46805038797eaa0c3463750b445cadecb6f86a",
+   "pad_bits": null
+  },
+  {
+   "source_path": "ModelTTSLocal/korva/korva.zip",
+   "encoded_path": "Extensions/engineTTS/korva/korva.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 124790218,
+   "size_encoded": 399328698,
+   "sha256": "1721785304a9de3707cb0616d5792ea0b5b8883ca863df6c96e053780c0955cc",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/adam.zip",
+   "encoded_path": "Extensions/engineTTS/piper/adam.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472513,
+   "size_encoded": 100712042,
+   "sha256": "e22c819fa511bb3e0fe26a9e2ea6d5066bd882d7e80d9973473bc1f22778132d",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/banmai.zip",
+   "encoded_path": "Extensions/engineTTS/piper/banmai.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472573,
+   "size_encoded": 100712234,
+   "sha256": "3f298d4939f93ad2d26562f30bd50e9493f18660d16b69708eeb8253194ac19d",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/lacphi.zip",
+   "encoded_path": "Extensions/engineTTS/piper/lacphi.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472540,
+   "size_encoded": 100712128,
+   "sha256": "598797387eacc0be0eb66601ab196b13718fbb74c0eb9733e8520e42cf9d7144",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/lananh.zip",
+   "encoded_path": "Extensions/engineTTS/piper/lananh.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472520,
+   "size_encoded": 100712064,
+   "sha256": "f5d1187023312c1db9ae0e025dee2bb9d67381e1614adeb1f24905cac478e77c",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/ly.zip",
+   "encoded_path": "Extensions/engineTTS/piper/ly.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472517,
+   "size_encoded": 100712056,
+   "sha256": "1cd4f94086bc8ec557c4a644f7b6c01f1d5d1b701a9423bbca728cfcca106e77",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/maiphuong.zip",
+   "encoded_path": "Extensions/engineTTS/piper/maiphuong.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472546,
+   "size_encoded": 100712148,
+   "sha256": "235a72d875f2c673db0fd3512ecccb407d25cc363798d84408beafb8fdd3c744",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/manhdung.zip",
+   "encoded_path": "Extensions/engineTTS/piper/manhdung.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472582,
+   "size_encoded": 100712264,
+   "sha256": "c85b0325f76f4ce04322cd582845b3ed468155587f6c3bbe30048db3bbc16ce6",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/minhquang.zip",
+   "encoded_path": "Extensions/engineTTS/piper/minhquang.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472581,
+   "size_encoded": 100712260,
+   "sha256": "ca3afc1f218ccca336d79a242997fbad3c69ab77e33ba63e1c4225ff6bc5f1db",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/ngochuyen.zip",
+   "encoded_path": "Extensions/engineTTS/piper/ngochuyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472586,
+   "size_encoded": 100712276,
+   "sha256": "e46eeb0ebdd65621e9218735200172a521f669f1f6f064f325760f527a896608",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/ngocngan.zip",
+   "encoded_path": "Extensions/engineTTS/piper/ngocngan.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472528,
+   "size_encoded": 100712090,
+   "sha256": "b81999ca75d4c2a98ad2f5336d32a9c72b7197843bd4061a1dae8e036fb0cffd",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/phuonglinh.zip",
+   "encoded_path": "Extensions/engineTTS/piper/phuonglinh.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472540,
+   "size_encoded": 100712128,
+   "sha256": "2562d816cc495e969111216c6d67f91bed6e911818e0e0d4b98fe0aa35c0cd5b",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/phuongtrang.zip",
+   "encoded_path": "Extensions/engineTTS/piper/phuongtrang.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472590,
+   "size_encoded": 100712288,
+   "sha256": "145e60edea875dea667aaee61c24f69905df5f50336614b0d50df84c8d0376c2",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/vi_north.zip",
+   "encoded_path": "Extensions/engineTTS/piper/vi_north.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 38210822,
+   "size_encoded": 122274632,
+   "sha256": "22d48c082aff50751d7fe479d628d0751230a0127cc334d9653a297a5fb068f6",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/vi_south.zip",
+   "encoded_path": "Extensions/engineTTS/piper/vi_south.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 38210824,
+   "size_encoded": 122274638,
+   "sha256": "ed43203c01010b3e46523760a5e160f00f3862b2674b73c55ea27e6837344492",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "ModelTTSLocal/piper/yannew.zip",
+   "encoded_path": "Extensions/engineTTS/piper/yannew.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31472524,
+   "size_encoded": 100712078,
+   "sha256": "7c58191604bbb07492579aa95de31463e69770fd7c0a64be627b98198375ca1c",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "ModelTTSLocal/supertonic/supertonic-3.zip",
+   "encoded_path": "Extensions/engineTTS/supertonic/supertonic-3.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 100272281,
+   "size_encoded": 320871300,
+   "sha256": "c74aa339c544896ccd20375ac29fc0201de7083e912c5cd406664a99d8f2d689",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "ModelTTSLocal/vieneu-nano/vieneu-v3-nano-v4.zip",
+   "encoded_path": "Extensions/engineTTS/vieneu-nano/vieneu-v3-nano-v4.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 73839212,
+   "size_encoded": 236285480,
+   "sha256": "0cdd0dd2fee84bd878406cc7efbbe887604a5a9dcfa920588c6578bdd9abb422",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "ModelTTSLocal/vieneu-turbo/vieneu-v3-turbo.zip",
+   "encoded_path": "Extensions/engineTTS/vieneu-turbo/vieneu-v3-turbo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 187993859,
+   "size_encoded": 601580350,
+   "sha256": "cf29fcf43ceea672a9078c1eee21497fd1bd14e552bac866a88216ff2c9c578c",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-adam.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-adam.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707832,
+   "size_encoded": 85465064,
+   "sha256": "f330429489bd8986f130560c33ec76215db5771d82ace5d5733e1925351f85fd",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-adam_bua.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-adam_bua.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707864,
+   "size_encoded": 85465166,
+   "sha256": "78370304f66fce55616f62cda2f5fa4f685fb1961b1b1b6ca8de76696c86c900",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-anh_khoi.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-anh_khoi.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707862,
+   "size_encoded": 85465160,
+   "sha256": "44ae4cfb790a8e7b68c40fd9d124e2f25f1644c10c20512527faafb9cbc81995",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-doan_trang.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-doan_trang.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707875,
+   "size_encoded": 85465200,
+   "sha256": "a7161f20e6ff8145df057c13b2c02fff994abe94b70dd245b6815e423deaafba",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-duc_tri.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-duc_tri.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707866,
+   "size_encoded": 85465172,
+   "sha256": "745b871fdcdc9ccae1f442bb1485a20f12961841f402ec56b939513389c418e9",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-kim_thanh.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-kim_thanh.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707868,
+   "size_encoded": 85465178,
+   "sha256": "f8f26beb7cf698375596531e4da29a5ed92cc3bfc8bb591e870ffac3cf2d4949",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-mai_anh.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-mai_anh.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707851,
+   "size_encoded": 85465124,
+   "sha256": "70439ad3f420e4581bec06c8d1feecf940662311dcc0b32ff9913998d7308fe5",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-manh_dung.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-manh_dung.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707881,
+   "size_encoded": 85465220,
+   "sha256": "c882772c0b04d1ad825d4dc278121ce68f58be056317ac8e06fe089029c721b2",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-minh_duc.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-minh_duc.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707870,
+   "size_encoded": 85465184,
+   "sha256": "b492c63de779080134857ef95c70a6c8d4717d1087492a32fc66668cdf530cd1",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-minh_quan_pro.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-minh_quan_pro.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707850,
+   "size_encoded": 85465120,
+   "sha256": "83bf80c5fedefa30e9a7c677ef4b82323d7d3d10bfdcc902b3bff26fc9df2698",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-minh_triet.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-minh_triet.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707875,
+   "size_encoded": 85465200,
+   "sha256": "afdd88e466f131191d6030d77409cfe9e02ba77d1455f5d11042946559987b2d",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-my_duyen.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-my_duyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707870,
+   "size_encoded": 85465184,
+   "sha256": "82805db141455ca700689d7b86583b08630c883ef48a25a29d50523b15db5a40",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-ngoc_huyen.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-ngoc_huyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707884,
+   "size_encoded": 85465230,
+   "sha256": "f59a1df03fb82be65d750ae9c531ef1d8a00aac4de36b377dc48dd34744caab7",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-ngoc_linh.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-ngoc_linh.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707872,
+   "size_encoded": 85465192,
+   "sha256": "8aaff030ecb9dc6301c1770bc3f682f52200cd95c245451a4e9d5a7558414cad",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-ngoc_tran.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-ngoc_tran.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707878,
+   "size_encoded": 85465210,
+   "sha256": "e29284786a7e9182400d1ab045e7262721d128f84abd3c351f8cad22215a292c",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-pham_tuyen.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-pham_tuyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707885,
+   "size_encoded": 85465232,
+   "sha256": "5fb22fb28a18a7b719cd36ce624cf34e448a01c8388db9fc60c2c271b66bcf93",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-quang_son.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-quang_son.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707873,
+   "size_encoded": 85465194,
+   "sha256": "25f2d145a4d2078f538a1fa3a4cc3196dde6b86a9f710b5eafb310654dd4181a",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-quynh_anh.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-quynh_anh.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707872,
+   "size_encoded": 85465192,
+   "sha256": "851ce3ad51ead63f41252851efabda497a12fa1013978703f5b6b528ce7d1a59",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-thai_son.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-thai_son.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707865,
+   "size_encoded": 85465168,
+   "sha256": "bcbe2a037497d6b8fba571601ecc39315ab0e2fe7dffb54540360e5321aaabd2",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-thanh_binh.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-thanh_binh.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707876,
+   "size_encoded": 85465204,
+   "sha256": "6770f596132cddd35feb8805ce1e3562654917b8af8992777b5ccc577c5d7aca",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-thien_tam_duc.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-thien_tam_duc.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707908,
+   "size_encoded": 85465306,
+   "sha256": "923d547017450cafc412507302de101513b0467a789c5e450fa29a2003b60394",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-thuc_doan.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-thuc_doan.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707880,
+   "size_encoded": 85465216,
+   "sha256": "157a2139d11d4745967b51bd0ff860062ca80e08d0c889b9266fe274e5910272",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-thuy_dung.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-thuy_dung.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707874,
+   "size_encoded": 85465198,
+   "sha256": "2c2e7d192d123db1b39a9b4bfe192859005df0d52044a42fbd8bdf412cfc2c2c",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-truc_ly.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-truc_ly.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707853,
+   "size_encoded": 85465130,
+   "sha256": "5b6cb82631a1f61d0800259e486d03da6a6aaebfa6c8bfe538e7c75545d86486",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "ModelTTSLocal/vifast/vifast-xuan_vinh.zip",
+   "encoded_path": "Extensions/engineTTS/vifast/vifast-xuan_vinh.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 26707876,
+   "size_encoded": 85465204,
+   "sha256": "10bb1347765c644b73b0a2f7a9cc07178d47d537201e3652d458c71620f5d6b8",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/engineTTS/edge/tts_edge.zip",
+   "encoded_path": "Extensions/engineTTS/edge/tts_edge.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 41427,
+   "size_encoded": 132568,
+   "sha256": "c36cd331469fd4b5972e15e0d13c6e7378116453c4467611c6633139e90fd800",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/engineTTS/edge/tts_edge.json",
+   "encoded_path": "Extensions/engineTTS/edge/tts_edge.json.mahoa.txt",
+   "method": "text",
+   "size_source": 385,
+   "size_encoded": 1289,
+   "sha256": "82f2a206c0647b376011aa48208f068911ea4360ee00b90d085921664f479d60",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/sangtacviet.com/APP_Sáng_Tác_Việt.zip",
+   "encoded_path": "Extensions/truyenchu/sangtacviet.com/APP_Sáng_Tác_Việt.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 36134,
+   "size_encoded": 115630,
+   "sha256": "a2d9b33a8b6bbcdf14d39fc485b9be9a6857fb8431cdc51031cf7a518b34e606",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyenchu/sangtacviet.com/APP_Sáng_Tác_Việt.json",
+   "encoded_path": "Extensions/truyenchu/sangtacviet.com/APP_Sáng_Tác_Việt.json.mahoa.txt",
+   "method": "text",
+   "size_source": 432,
+   "size_encoded": 1421,
+   "sha256": "022b20f0b44a809ad5e892dbe961b8fc9aa5e2eb79cb4bc9e232f040fe5a8208",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/saltyvixenstories.com/Salty_Vixen.zip",
+   "encoded_path": "Extensions/truyenchu/saltyvixenstories.com/Salty_Vixen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 8929,
+   "size_encoded": 28574,
+   "sha256": "efc7866b9de5fda9ab429c7b897f4c652f6cd9896d0cc3ac8e8cab85abc2f60a",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyenchu/saltyvixenstories.com/Salty_Vixen.json",
+   "encoded_path": "Extensions/truyenchu/saltyvixenstories.com/Salty_Vixen.json.mahoa.txt",
+   "method": "text",
+   "size_source": 396,
+   "size_encoded": 1351,
+   "sha256": "8058c764136a00ffe953febd495b4fd15ddad286b3bbd8c1fea4ffda3f8b42de",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/truyencogiaothaox.net/Truyen_Co_Giao_Thao.zip",
+   "encoded_path": "Extensions/truyenchu/truyencogiaothaox.net/Truyen_Co_Giao_Thao.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 9999,
+   "size_encoded": 31998,
+   "sha256": "af2d085b190ce28ace5df91fb35417912aa8c859117fee7462d5ad5fa63f8e17",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyenchu/truyencogiaothaox.net/Truyen_Co_Giao_Thao.json",
+   "encoded_path": "Extensions/truyenchu/truyencogiaothaox.net/Truyen_Co_Giao_Thao.json.mahoa.txt",
+   "method": "text",
+   "size_source": 424,
+   "size_encoded": 1445,
+   "sha256": "83a4fa798d134ec4c51d2c16c85261ed18381779fcc3c9fe50bd291a9ba4e36b",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/tvtruyen1.com [ivanzzz]/TruyenTV.zip",
+   "encoded_path": "Extensions/truyenchu/tvtruyen1.com [ivanzzz]/TruyenTV.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 13477,
+   "size_encoded": 43128,
+   "sha256": "d4d7a0c03ce18fd56e1040e5d0079402e3c62551821f28baeac443c01bf2df07",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyenchu/tvtruyen1.com [ivanzzz]/TruyenTV.json",
+   "encoded_path": "Extensions/truyenchu/tvtruyen1.com [ivanzzz]/TruyenTV.json.mahoa.txt",
+   "method": "text",
+   "size_source": 386,
+   "size_encoded": 1322,
+   "sha256": "ebcaa49c2aa93aef5fcf4dc2960fe7a67546a9643d5e2d49c74e6ccebcdd7b71",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/khotruyenchu.fun [B]/Kho_Truyện_Chữ.zip",
+   "encoded_path": "Extensions/truyenchu/khotruyenchu.fun [B]/Kho_Truyện_Chữ.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 12519,
+   "size_encoded": 40062,
+   "sha256": "50a6efc07b857a454a45f9a5c572288e97c6158b0a6184ace7670478809347b1",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyenchu/khotruyenchu.fun [B]/Kho_Truyện_Chữ.json",
+   "encoded_path": "Extensions/truyenchu/khotruyenchu.fun [B]/Kho_Truyện_Chữ.json.mahoa.txt",
+   "method": "text",
+   "size_source": 432,
+   "size_encoded": 1428,
+   "sha256": "db7b81675ad004a7c90af11ef10a7b0f875265188e00f9d299adba84691b124c",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/lohi2.com [ivanzzz]/LoHi.zip",
+   "encoded_path": "Extensions/truyenchu/lohi2.com [ivanzzz]/LoHi.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 65543,
+   "size_encoded": 209738,
+   "sha256": "4bbff41a328ceeb2b043aecb211370a293d1eea1d2ea6d7f1efb9ad024ca03c0",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/truyenchu/lohi2.com [ivanzzz]/LoHi.json",
+   "encoded_path": "Extensions/truyenchu/lohi2.com [ivanzzz]/LoHi.json.mahoa.txt",
+   "method": "text",
+   "size_source": 354,
+   "size_encoded": 1196,
+   "sha256": "4198b03a16074e9d54ea4f5814d0cb7a079bb069aa4db5b92b1fe4501f479346",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/wikicv.org/Wiki_Dịch.zip",
+   "encoded_path": "Extensions/truyenchu/wikicv.org/Wiki_Dịch.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 17660,
+   "size_encoded": 56512,
+   "sha256": "adecea5425fd813c3610c9f6d01c5835e274590432a4a7288fab71a79796723a",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyenchu/wikicv.org/Wiki_Dịch.json",
+   "encoded_path": "Extensions/truyenchu/wikicv.org/Wiki_Dịch.json.mahoa.txt",
+   "method": "text",
+   "size_source": 365,
+   "size_encoded": 1203,
+   "sha256": "2d2482d6efdd0cb9c3c92fad2d627294e42bfc86969a1123d8fe8f8d5cb887cf",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/metruyenchu.co/Mê_Truyện_Chữ_co.zip",
+   "encoded_path": "Extensions/truyenchu/metruyenchu.co/Mê_Truyện_Chữ_co.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 9202,
+   "size_encoded": 29448,
+   "sha256": "a5e8183389f2e7ea3f0a81c3971bba9169de3a8036790abddd03c828ad562d39",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyenchu/metruyenchu.co/Mê_Truyện_Chữ_co.json",
+   "encoded_path": "Extensions/truyenchu/metruyenchu.co/Mê_Truyện_Chữ_co.json.mahoa.txt",
+   "method": "text",
+   "size_source": 429,
+   "size_encoded": 1395,
+   "sha256": "04eedd165cdc8a7b2a204f4b6441da83dc0a5e3e34e8eac51b9bd62a119151ea",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/android.lonoapp.net/APP_MTC.zip",
+   "encoded_path": "Extensions/truyenchu/android.lonoapp.net/APP_MTC.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 35527,
+   "size_encoded": 113688,
+   "sha256": "d2473967ad0e43e0035ddc9bdf19aed9edcb8d2e3a44ed828402eb2b853351e6",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyenchu/android.lonoapp.net/APP_MTC.json",
+   "encoded_path": "Extensions/truyenchu/android.lonoapp.net/APP_MTC.json.mahoa.txt",
+   "method": "text",
+   "size_source": 374,
+   "size_encoded": 1251,
+   "sha256": "5203d8f9278580f9540b250c9b4c7827f10e0ab20ec48a4a60beb3a7c020da6c",
+   "pad_bits": null
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,314 @@
+{
+ "release": "mahoa-models-v1",
+ "count": 44,
+ "assets": [
+  {
+   "path": "Extensions/engineTTS/korva/korva.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__korva__korva.zip.mahoa.txt",
+   "size": 399328698,
+   "sha256": "796369cd7fea464fbde1ff05660ca012e8ae8a40c94bb7d7d78b82d0acedab55",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__korva__korva.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/adam.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__adam.zip.mahoa.txt",
+   "size": 100712042,
+   "sha256": "b0607a0f824519f0105b19def488728ab648be6215dff193de25bdc6e6aaaffb",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__adam.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/banmai.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__banmai.zip.mahoa.txt",
+   "size": 100712234,
+   "sha256": "db12ea4170c6f3940811fede80917789da15c8ad7bc67e3c33fcb2f30996fefc",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__banmai.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/lacphi.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__lacphi.zip.mahoa.txt",
+   "size": 100712128,
+   "sha256": "78e9c3860ccbe5994929e5d6c1dbf7ffa0b530750e87ec4800345a7f8e9b1aec",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__lacphi.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/lananh.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__lananh.zip.mahoa.txt",
+   "size": 100712064,
+   "sha256": "f86ff98ec41f66fea2d6215a524a067e2278c6ef64b6cd26527902ee8ad701ad",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__lananh.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/ly.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__ly.zip.mahoa.txt",
+   "size": 100712056,
+   "sha256": "e3ad46f05bf3d3e48f793300ba1788b8e0cfd10110d9c5db12dde2aaec72fac5",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__ly.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/maiphuong.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__maiphuong.zip.mahoa.txt",
+   "size": 100712148,
+   "sha256": "c2e853ae05c0478ab0cc053fd5de867becc54884de5d05a89aeb0cbbd2043c33",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__maiphuong.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/manhdung.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__manhdung.zip.mahoa.txt",
+   "size": 100712264,
+   "sha256": "352ce9aa6e4d839c8deb3424455e886fb7037b4959932a09f88bc9181b44905b",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__manhdung.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/minhquang.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__minhquang.zip.mahoa.txt",
+   "size": 100712260,
+   "sha256": "5df2366fd3178146a9d12377e7d09a5fafa9926dcfe6feb63ebae515f7462562",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__minhquang.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/ngochuyen.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__ngochuyen.zip.mahoa.txt",
+   "size": 100712276,
+   "sha256": "1767fa05568fc37f9298e713b47f31672b2c7d532b6ed352a181cc1313c62505",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__ngochuyen.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/ngocngan.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__ngocngan.zip.mahoa.txt",
+   "size": 100712090,
+   "sha256": "c7f0c35dd611fe3d5eb421a54254201b2994fef32a387158f77a991e1eb521c0",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__ngocngan.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/phuonglinh.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__phuonglinh.zip.mahoa.txt",
+   "size": 100712128,
+   "sha256": "9e85ea83bb27fdc50e6836ddf36fc0f2364fd36f18b99ab728ca0b14691d213b",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__phuonglinh.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/phuongtrang.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__phuongtrang.zip.mahoa.txt",
+   "size": 100712288,
+   "sha256": "42c394474af83ebc3817ec46712fded99600ce6dfd60a357d82cd0627e93e7f2",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__phuongtrang.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/vi_north.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__vi_north.zip.mahoa.txt",
+   "size": 122274632,
+   "sha256": "833b9739103ce8f93d278f1c4d95e34a042d24914fbc7c77e7d9040d5628f75e",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__vi_north.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/vi_south.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__vi_south.zip.mahoa.txt",
+   "size": 122274638,
+   "sha256": "dd6fff55c0c53e0078005a86ed044d141dc1836dda1333fc3e1f150460ed5efb",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__vi_south.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/piper/yannew.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__piper__yannew.zip.mahoa.txt",
+   "size": 100712078,
+   "sha256": "6786db6b0ce9ec1cf188cd6a78f14d2e270aa3c4584542e17297a05a1c691abd",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__piper__yannew.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/supertonic/supertonic-3.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__supertonic__supertonic-3.zip.mahoa.txt",
+   "size": 320871300,
+   "sha256": "abfb0e98a33187e572e608e3809d601362839e74d837a2d507e215e7dae6895e",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__supertonic__supertonic-3.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vieneu-nano/vieneu-v3-nano-v4.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vieneu-nano__vieneu-v3-nano-v4.zip.mahoa.txt",
+   "size": 236285480,
+   "sha256": "abd1e35780d0990c274281efa31b9eeebeb9a6fd2ce56a94574262132499905d",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vieneu-nano__vieneu-v3-nano-v4.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vieneu-turbo/vieneu-v3-turbo.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vieneu-turbo__vieneu-v3-turbo.zip.mahoa.txt",
+   "size": 601580350,
+   "sha256": "f12d0837fbb5eb63accb9f4d44caa13b3f7468c042e6f97b890ad890840f1ff2",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vieneu-turbo__vieneu-v3-turbo.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-adam.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-adam.zip.mahoa.txt",
+   "size": 85465064,
+   "sha256": "7f534e7e3a63dc8dc438053b87f745cd1a14e47983b3b649925a56972d3db1b9",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-adam.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-adam_bua.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-adam_bua.zip.mahoa.txt",
+   "size": 85465166,
+   "sha256": "93772c0ec6cdae8a11c413367a682bcda29b6dd01690f8cbf34e3334b233bb31",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-adam_bua.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-anh_khoi.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-anh_khoi.zip.mahoa.txt",
+   "size": 85465160,
+   "sha256": "feef8c542364a693383023a93511c4d7736e0ca20d0d1bc7543de719fadf5250",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-anh_khoi.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-doan_trang.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-doan_trang.zip.mahoa.txt",
+   "size": 85465200,
+   "sha256": "c1590d0b7002a43f07b24379febcc49a4bec51f4f039fa2e915246e689cb72e3",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-doan_trang.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-duc_tri.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-duc_tri.zip.mahoa.txt",
+   "size": 85465172,
+   "sha256": "e8b3153bfe71bdcf7c19cc8d730a756a50576a31ae990d180e1ee8981bca991d",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-duc_tri.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-kim_thanh.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-kim_thanh.zip.mahoa.txt",
+   "size": 85465178,
+   "sha256": "1fe3f274b1755729c631fe1ed80d169f8a0aef0fa23c9291753644b93ec6445c",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-kim_thanh.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-mai_anh.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-mai_anh.zip.mahoa.txt",
+   "size": 85465124,
+   "sha256": "22488b5233306063a202756430f96bf43e7ffdad251d2700934977f603f5d8bd",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-mai_anh.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-manh_dung.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-manh_dung.zip.mahoa.txt",
+   "size": 85465220,
+   "sha256": "5f7a3f9937ca51da87eb34ff0d26d503886dfce4956a05366408b5ae07d1b9fa",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-manh_dung.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-minh_duc.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-minh_duc.zip.mahoa.txt",
+   "size": 85465184,
+   "sha256": "255019d73ad7a33d425b448639d385c6541dede9a639fe26d4e8c095b25f41e0",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-minh_duc.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-minh_quan_pro.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-minh_quan_pro.zip.mahoa.txt",
+   "size": 85465120,
+   "sha256": "6a29eaa29b664b95ef74957e3cb4c0c662ce087173c8c04b674330eb150ee2cc",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-minh_quan_pro.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-minh_triet.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-minh_triet.zip.mahoa.txt",
+   "size": 85465200,
+   "sha256": "363932b02087ec1e65f475e131ce5e2b4de56d68037ec71fa6719756aa6ee48c",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-minh_triet.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-my_duyen.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-my_duyen.zip.mahoa.txt",
+   "size": 85465184,
+   "sha256": "6085419d7c426b2d600ee514dd5692afb28c34c22115cd90b1f65b47c2281584",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-my_duyen.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-ngoc_huyen.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-ngoc_huyen.zip.mahoa.txt",
+   "size": 85465230,
+   "sha256": "50a9ea235f2e1ace3fb88385f764a52ee3d258c33877cd21a968ed054ce98cd6",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-ngoc_huyen.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-ngoc_linh.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-ngoc_linh.zip.mahoa.txt",
+   "size": 85465192,
+   "sha256": "9a83d8e7c49defd1c98e193d3cc6918df73d17dae5b5738b81211bf64c421e36",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-ngoc_linh.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-ngoc_tran.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-ngoc_tran.zip.mahoa.txt",
+   "size": 85465210,
+   "sha256": "d6f6e790542bde2573f0a8be3d52c016a93ca1d1ec66defa00e213013d0feedc",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-ngoc_tran.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-pham_tuyen.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-pham_tuyen.zip.mahoa.txt",
+   "size": 85465232,
+   "sha256": "83531fb5e9a0b532c9e92a0d8fd6a52f2dfa79916379c9461c907ac98a211a82",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-pham_tuyen.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-quang_son.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-quang_son.zip.mahoa.txt",
+   "size": 85465194,
+   "sha256": "db1646d35096552b334ce7a85be56575abda224d07901f9762e37d97f6b1d196",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-quang_son.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-quynh_anh.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-quynh_anh.zip.mahoa.txt",
+   "size": 85465192,
+   "sha256": "8939ce8d7b74ea72d6dc575aa173c55536c45314624938be9556ad6670232dbe",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-quynh_anh.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-thai_son.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-thai_son.zip.mahoa.txt",
+   "size": 85465168,
+   "sha256": "6cc1cd58bf748802047874334628c979f77699f1d9dbd7ae341edad47bdc4848",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-thai_son.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-thanh_binh.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-thanh_binh.zip.mahoa.txt",
+   "size": 85465204,
+   "sha256": "68694f3c8049b055a2fe176412c1d99a105d06660927bfbb145d671ea8a17af2",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-thanh_binh.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-thien_tam_duc.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-thien_tam_duc.zip.mahoa.txt",
+   "size": 85465306,
+   "sha256": "7c5ef0e31b9f1c395db36a1db93d1c81ab3f694c77e49203ff52acc9869e600f",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-thien_tam_duc.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-thuc_doan.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-thuc_doan.zip.mahoa.txt",
+   "size": 85465216,
+   "sha256": "4f04cda9696385216c1c8a510ad81ac7d0acb9115c66ba1df45fa4fc034cb181",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-thuc_doan.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-thuy_dung.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-thuy_dung.zip.mahoa.txt",
+   "size": 85465198,
+   "sha256": "605a6489557f93d155bfb806399285f7110d9cdf3a29512bcf64e8c108ebb304",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-thuy_dung.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-truc_ly.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-truc_ly.zip.mahoa.txt",
+   "size": 85465130,
+   "sha256": "21e88f1a0ca769a8407dd1cd7821bcccedb331fbbda498023d882a0ba3bee6d6",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-truc_ly.zip.mahoa.txt"
+  },
+  {
+   "path": "Extensions/engineTTS/vifast/vifast-xuan_vinh.zip.mahoa.txt",
+   "asset": "Extensions__engineTTS__vifast__vifast-xuan_vinh.zip.mahoa.txt",
+   "size": 85465204,
+   "sha256": "307dbfe94efc72a1143322acb580cd787070aa4b7cd5559f00f3e15c1e9c6163",
+   "url": "https://github.com/dungbeommm/NovelBook-Extensions/releases/download/mahoa-models-v1/Extensions__engineTTS__vifast__vifast-xuan_vinh.zip.mahoa.txt"
+  }
+ ]
+}
