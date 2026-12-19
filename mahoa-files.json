@@ -889,7 +889,7 @@
  },
  {
   "path": "Extensions/truyentranh.json",
-  "size": 24687
+  "size": 25998
  },
  {
   "path": "Extensions/truyentranh/baotangtruyen32.top/B_o_T_ng_Truy_n.icon.png",
@@ -1108,6 +1108,18 @@
   "size": 42752
  },
  {
+  "path": "Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.icon.png",
+  "size": 2944
+ },
+ {
+  "path": "Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.json.mahoa.txt",
+  "size": 1772
+ },
+ {
+  "path": "Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.zip.mahoa.txt",
+  "size": 42240
+ },
+ {
   "path": "Extensions/truyentranh/truyengg.com/Truy_n_GG.icon.png",
   "size": 5754
  },
@@ -1221,11 +1233,11 @@
  },
  {
   "path": "ext.json",
-  "size": 80696
+  "size": 82007
  },
  {
   "path": "manifest.json",
-  "size": 73326
+  "size": 74153
  },
  {
   "path": "tts.json",
