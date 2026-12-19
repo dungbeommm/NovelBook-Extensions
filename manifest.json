@@ -2,9 +2,9 @@
  "source_bucket": "uri410/NovelBook_Extend",
  "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
  "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
- "encoded_file_count": 215,
- "total_size_source": 1645790475,
- "total_size_encoded": 5266534941,
+ "encoded_file_count": 217,
+ "total_size_source": 1645804174,
+ "total_size_encoded": 5266578953,
  "files": [
   {
    "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
@@ -1939,6 +1939,24 @@
    "size_source": 364,
    "size_encoded": 1238,
    "sha256": "99e989754b0d6cd19c4b64a07d1ba4a57e927735596aceb78405b53428796044",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.zip",
+   "encoded_path": "Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 13200,
+   "size_encoded": 42240,
+   "sha256": "83a91bebbbc4a754e61ecb0777b73b1e2a56a2c809656a130bd64088662e0f8d",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.json",
+   "encoded_path": "Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.json.mahoa.txt",
+   "method": "text",
+   "size_source": 499,
+   "size_encoded": 1772,
+   "sha256": "c90d7c9ae4a1c5768c456ac1a2e1c16302f83d5dc32e165b944c27c5ecbb5f97",
    "pad_bits": null
   }
  ],

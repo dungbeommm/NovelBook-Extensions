@@ -3,7 +3,7 @@
  "type": "extensions",
  "encoded": true,
  "encoding": "novelbook_mahoa",
- "count": 85,
+ "count": 86,
  "items": [
   {
    "name": "Truyện Full",
@@ -1704,6 +1704,26 @@
    "method": "bytes",
    "pad_bits": 4,
    "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyentranh/mangadex.org/MangaDex.icon.png"
+  },
+  {
+   "name": "TruyenDexForIu",
+   "website": "truyendexforiu-eqb2ezyxc-pendragon10.vercel.app",
+   "website_url": "https://truyendexforiu-eqb2ezyxc-pendragon10.vercel.app",
+   "author": "Pendragonist",
+   "version": 3,
+   "type": "comic",
+   "category": "truyentranh",
+   "description": "TruyenDexForIu (MangaDex) cho NovelBook: đủ mức contentRating (an toàn, gợi cảm, erotica, pornographic), nhiều danh mục lọc, ưu tiên tiếng Việt, fallback tiếng Anh, bọc ảnh qua Cloudflare Worker proxy.",
+   "locale": "vi_VN",
+   "file": "Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.zip.mahoa.txt",
+   "download_link": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.zip.mahoa.txt",
+   "size": 42240,
+   "original_file": "Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.zip",
+   "original_size": 13200,
+   "sha256": "83a91bebbbc4a754e61ecb0777b73b1e2a56a2c809656a130bd64088662e0f8d",
+   "method": "bytes",
+   "pad_bits": 0,
+   "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.icon.png"
   }
  ]
 }
