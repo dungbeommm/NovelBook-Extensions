@@ -5,7 +5,7 @@
  "folder": "Extensions/truyentranh",
  "encoded": true,
  "encoding": "novelbook_mahoa",
- "count": 26,
+ "count": 27,
  "items": [
   {
    "name": "TruyenVN",
@@ -526,6 +526,26 @@
    "method": "bytes",
    "pad_bits": 4,
    "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.icon.png"
+  },
+  {
+   "name": "MangaDex",
+   "website": "mangadex.org",
+   "website_url": "https://mangadex.org",
+   "author": "uri410",
+   "version": 2,
+   "type": "comic",
+   "category": "truyentranh",
+   "description": "Đọc truyện tranh MangaDex tiếng Việt (ảnh full)",
+   "locale": "vi_VN",
+   "file": "Extensions/truyentranh/mangadex.org/MangaDex.zip.mahoa.txt",
+   "download_link": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyentranh/mangadex.org/MangaDex.zip.mahoa.txt",
+   "size": 39224,
+   "original_file": "Extensions/truyentranh/mangadex.org/MangaDex.zip",
+   "original_size": 12257,
+   "sha256": "730933779eb4b0c1943df06a9397fe6eb83b400694224903f74c401d856e189b",
+   "method": "bytes",
+   "pad_bits": 4,
+   "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyentranh/mangadex.org/MangaDex.icon.png"
   }
  ]
 }

@@ -2,9 +2,9 @@
  "source_bucket": "uri410/NovelBook_Extend",
  "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
  "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
- "encoded_file_count": 213,
- "total_size_source": 1645777854,
- "total_size_encoded": 5266494479,
+ "encoded_file_count": 215,
+ "total_size_source": 1645790475,
+ "total_size_encoded": 5266534941,
  "files": [
   {
    "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
@@ -1921,6 +1921,24 @@
    "size_source": 374,
    "size_encoded": 1251,
    "sha256": "5203d8f9278580f9540b250c9b4c7827f10e0ab20ec48a4a60beb3a7c020da6c",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/mangadex.org/MangaDex.zip",
+   "encoded_path": "Extensions/truyentranh/mangadex.org/MangaDex.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 12257,
+   "size_encoded": 39224,
+   "sha256": "730933779eb4b0c1943df06a9397fe6eb83b400694224903f74c401d856e189b",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyentranh/mangadex.org/MangaDex.json",
+   "encoded_path": "Extensions/truyentranh/mangadex.org/MangaDex.json.mahoa.txt",
+   "method": "text",
+   "size_source": 364,
+   "size_encoded": 1238,
+   "sha256": "99e989754b0d6cd19c4b64a07d1ba4a57e927735596aceb78405b53428796044",
    "pad_bits": null
   }
  ],
