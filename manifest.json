@@ -3,8 +3,8 @@
  "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
  "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
  "encoded_file_count": 217,
- "total_size_source": 1645804174,
- "total_size_encoded": 5266578953,
+ "total_size_source": 1645722358,
+ "total_size_encoded": 5266317167,
  "files": [
   {
    "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
@@ -1261,18 +1261,18 @@
    "source_path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.zip",
    "encoded_path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 95285,
-   "size_encoded": 304912,
-   "sha256": "6ed5fa764e0135ded4d099631e090a62905a34d4acce1857958adb9791142590",
-   "pad_bits": 0
+   "size_source": 13463,
+   "size_encoded": 43082,
+   "sha256": "6702302f00243742140f94117f4d58ef526aa0735586cc397db8e9d4f4b3170f",
+   "pad_bits": 1
   },
   {
    "source_path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.json",
    "encoded_path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.json.mahoa.txt",
    "method": "text",
-   "size_source": 376,
-   "size_encoded": 1233,
-   "sha256": "f9b6bfd35488009b96a953fccc975cbc47d52d748999746f7f85031bb7deb4d7",
+   "size_source": 382,
+   "size_encoded": 1277,
+   "sha256": "1c836ad0c9dfa7a27d5385f24ae5ef80c05c254e4f9e0a3a219b9513af93d72c",
    "pad_bits": null
   },
   {
