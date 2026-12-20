@@ -889,7 +889,7 @@
  },
  {
   "path": "Extensions/truyentranh.json",
-  "size": 25998
+  "size": 26029
  },
  {
   "path": "Extensions/truyentranh/baotangtruyen32.top/B_o_T_ng_Truy_n.icon.png",
@@ -909,11 +909,11 @@
  },
  {
   "path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.json.mahoa.txt",
-  "size": 1233
+  "size": 1277
  },
  {
   "path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.zip.mahoa.txt",
-  "size": 304912
+  "size": 43082
  },
  {
   "path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.icon.png",
@@ -1233,11 +1233,11 @@
  },
  {
   "path": "ext.json",
-  "size": 82007
+  "size": 82038
  },
  {
   "path": "manifest.json",
-  "size": 74153
+  "size": 74152
  },
  {
   "path": "tts.json",
