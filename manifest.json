@@ -2,9 +2,9 @@
  "source_bucket": "uri410/NovelBook_Extend",
  "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
  "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
- "encoded_file_count": 217,
- "total_size_source": 1645722358,
- "total_size_encoded": 5266317167,
+ "encoded_file_count": 223,
+ "total_size_source": 1645821615,
+ "total_size_encoded": 5266634988,
  "files": [
   {
    "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
@@ -163,19 +163,19 @@
    "source_path": "Extensions/StorySources/isach.info/iSach.json",
    "encoded_path": "Extensions/truyenchu/isach.info/iSach.json.mahoa.txt",
    "method": "text",
-   "size_source": 304,
-   "size_encoded": 1022,
-   "sha256": "1b9a5bff3c343e61186bcdecbbcc1b9f2860b95eaf6429d29db100b282e524a5",
+   "size_source": 353,
+   "size_encoded": 1186,
+   "sha256": "25e6a1e93c6100b3e58e39c1daa4c9a916bbf392ab10dafcc15af2e724f48bb3",
    "pad_bits": null
   },
   {
    "source_path": "Extensions/StorySources/isach.info/iSach.zip",
    "encoded_path": "Extensions/truyenchu/isach.info/iSach.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 14513,
-   "size_encoded": 46442,
-   "sha256": "15417ee54c96f09afae2ddd425e841874926dcaf314e916ba2c80d853292ae4f",
-   "pad_bits": 1
+   "size_source": 13534,
+   "size_encoded": 43310,
+   "sha256": "c46e3e40119f936009e80cf84ea6b3eb2439036363ba1bf43400d294f5c00e1d",
+   "pad_bits": 3
   },
   {
    "source_path": "Extensions/StorySources/luvevalandn2.co/Luvevaland.json",
@@ -1957,6 +1957,60 @@
    "size_source": 499,
    "size_encoded": 1772,
    "sha256": "c90d7c9ae4a1c5768c456ac1a2e1c16302f83d5dc32e165b944c27c5ecbb5f97",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/monkeydd.com/MonkeyD.zip",
+   "encoded_path": "Extensions/truyenchu/monkeydd.com/MonkeyD.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 45536,
+   "size_encoded": 145716,
+   "sha256": "359b3b900218dccb4f3bb60cdba5ec9f482e2b00d45a76552e5f4ee96a83c8fe",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/truyenchu/monkeydd.com/MonkeyD.json",
+   "encoded_path": "Extensions/truyenchu/monkeydd.com/MonkeyD.json.mahoa.txt",
+   "method": "text",
+   "size_source": 362,
+   "size_encoded": 1222,
+   "sha256": "0a416e84d1ed75d3d5cfde93e70cb5d762e2c41ea532c39ead0956ab8a8b871e",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.zip",
+   "encoded_path": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 29076,
+   "size_encoded": 93044,
+   "sha256": "3e210b3715c3cdd02d756fcef0b4bf74d4908ca550c12caf8eb0e0ddf104a2f1",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.json",
+   "encoded_path": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.json.mahoa.txt",
+   "method": "text",
+   "size_source": 380,
+   "size_encoded": 1296,
+   "sha256": "59ca63c817c5fc259a710773cde6c13fb0df44926cbc3ef4b046de6f50f7036e",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/tienvuc.me/Tiên_Vực.zip",
+   "encoded_path": "Extensions/truyenchu/tienvuc.me/Tiên_Vực.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 24454,
+   "size_encoded": 78254,
+   "sha256": "0dc1a8b528f9746d0170a5865b21ca47bd6b4288774258ee60506843d72314d7",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyenchu/tienvuc.me/Tiên_Vực.json",
+   "encoded_path": "Extensions/truyenchu/tienvuc.me/Tiên_Vực.json.mahoa.txt",
+   "method": "text",
+   "size_source": 379,
+   "size_encoded": 1257,
+   "sha256": "fdc7a17d02e4042ce7fa585b71215ef945661b4519896c451790d216f148df19",
    "pad_bits": null
   }
  ],
