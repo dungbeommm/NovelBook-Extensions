@@ -5,7 +5,7 @@
  "folder": "Extensions/truyenchu",
  "encoded": true,
  "encoding": "novelbook_mahoa",
- "count": 52,
+ "count": 53,
  "items": [
   {
    "name": "Truyện Full",
@@ -1046,6 +1046,26 @@
    "method": "bytes",
    "pad_bits": 3,
    "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/tienvuc.me/Ti%C3%AAn_V%E1%BB%B1c.icon.png"
+  },
+  {
+   "name": "Dammy.cc",
+   "website": "dammyy.cc",
+   "website_url": "https://dammyy.cc",
+   "author": "Alex",
+   "version": 2,
+   "type": "novel",
+   "category": "truyenchu",
+   "description": "Đọc truyện đam mỹ, ngôn tình hot nhất tại dammyy.cc",
+   "locale": "vi_VN",
+   "file": "Extensions/truyenchu/dammyy.cc/Dammy.cc.zip.mahoa.txt",
+   "download_link": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/dammyy.cc/Dammy.cc.zip.mahoa.txt",
+   "size": 33386,
+   "original_file": "Extensions/truyenchu/dammyy.cc/Dammy.cc.zip",
+   "original_size": 10433,
+   "sha256": "bfdbee77bfaa70df084ac840af1fa1e733928400f465456ef690b7357a6035d4",
+   "method": "bytes",
+   "pad_bits": 1,
+   "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/dammyy.cc/Dammy.cc.icon.png"
   }
  ]
 }

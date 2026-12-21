@@ -2,9 +2,9 @@
  "source_bucket": "uri410/NovelBook_Extend",
  "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
  "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
- "encoded_file_count": 223,
- "total_size_source": 1645821615,
- "total_size_encoded": 5266634988,
+ "encoded_file_count": 225,
+ "total_size_source": 1645832398,
+ "total_size_encoded": 5266669542,
  "files": [
   {
    "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
@@ -2011,6 +2011,24 @@
    "size_source": 379,
    "size_encoded": 1257,
    "sha256": "fdc7a17d02e4042ce7fa585b71215ef945661b4519896c451790d216f148df19",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyenchu/dammyy.cc/Dammy.cc.zip",
+   "encoded_path": "Extensions/truyenchu/dammyy.cc/Dammy.cc.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 10433,
+   "size_encoded": 33386,
+   "sha256": "bfdbee77bfaa70df084ac840af1fa1e733928400f465456ef690b7357a6035d4",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/truyenchu/dammyy.cc/Dammy.cc.json",
+   "encoded_path": "Extensions/truyenchu/dammyy.cc/Dammy.cc.json.mahoa.txt",
+   "method": "text",
+   "size_source": 350,
+   "size_encoded": 1168,
+   "sha256": "822d0e1d1205242676d60ee6fad244f58c3b3a991e73f5849094ee38533e2e13",
    "pad_bits": null
   }
  ],
