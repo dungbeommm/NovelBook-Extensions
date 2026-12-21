@@ -297,7 +297,7 @@
  },
  {
   "path": "Extensions/truyenchu.json",
-  "size": 50527
+  "size": 51398
  },
  {
   "path": "Extensions/truyenchu/Kho Truyện NovelBook/KhoTruyenNovelBook.icon.png",
@@ -358,6 +358,18 @@
  {
   "path": "Extensions/truyenchu/blhvip.vn [ivanzzz]/Bàn_Long.zip.mahoa.txt",
   "size": 46516
+ },
+ {
+  "path": "Extensions/truyenchu/dammyy.cc/Dammy.cc.icon.png",
+  "size": 1019
+ },
+ {
+  "path": "Extensions/truyenchu/dammyy.cc/Dammy.cc.json.mahoa.txt",
+  "size": 1168
+ },
+ {
+  "path": "Extensions/truyenchu/dammyy.cc/Dammy.cc.zip.mahoa.txt",
+  "size": 33386
  },
  {
   "path": "Extensions/truyenchu/doctruyen14.biz/Đọc_Truyện_14.icon.png",
@@ -1269,11 +1281,11 @@
  },
  {
   "path": "ext.json",
-  "size": 84620
+  "size": 85491
  },
  {
   "path": "manifest.json",
-  "size": 76134
+  "size": 76777
  },
  {
   "path": "tts.json",
