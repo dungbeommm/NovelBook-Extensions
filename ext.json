@@ -3,7 +3,7 @@
  "type": "extensions",
  "encoded": true,
  "encoding": "novelbook_mahoa",
- "count": 90,
+ "count": 87,
  "items": [
   {
    "name": "Truyện Full",
@@ -44,26 +44,6 @@
    "method": "bytes",
    "pad_bits": 4,
    "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/truyenwikidich.com/APP_Wikidich.icon.png"
-  },
-  {
-   "name": "iSach",
-   "website": "docsach.info",
-   "website_url": "https://docsach.info",
-   "author": "vBook",
-   "version": 3,
-   "type": "novel",
-   "category": "truyenchu",
-   "description": "Đọc truyện trên trang iSach",
-   "locale": "vi_VN",
-   "file": "Extensions/truyenchu/isach.info/iSach.zip.mahoa.txt",
-   "download_link": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/isach.info/iSach.zip.mahoa.txt",
-   "size": 43310,
-   "original_file": "Extensions/StorySources/isach.info/iSach.zip",
-   "original_size": 13534,
-   "sha256": "c46e3e40119f936009e80cf84ea6b3eb2439036363ba1bf43400d294f5c00e1d",
-   "method": "bytes",
-   "pad_bits": 3,
-   "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/isach.info/iSach.icon.png"
   },
   {
    "name": "Luvevaland",
@@ -304,26 +284,6 @@
    "method": "bytes",
    "pad_bits": 2,
    "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/vivutruyen.net/Vivu_Truy%E1%BB%87n.icon.png"
-  },
-  {
-   "name": "Audio Truyện Full",
-   "website": "vip.audiotruyenfull.org",
-   "website_url": "https://vip.audiotruyenfull.org",
-   "author": "",
-   "version": 1,
-   "type": "novel",
-   "category": "truyenchu",
-   "description": "Đọc truyện chữ, truyện audio online chất lượng cao từ Audio Truyện Full [NovelBook Autonomous open.js]",
-   "locale": "vi_VN",
-   "file": "Extensions/truyenchu/vip.audiotruyenfull.org/Audio_Truyện_Full.zip.mahoa.txt",
-   "download_link": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/vip.audiotruyenfull.org/Audio_Truy%E1%BB%87n_Full.zip.mahoa.txt",
-   "size": 49530,
-   "original_file": "Extensions/StorySources/vip.audiotruyenfull.org/Audio_Truyện_Full.zip",
-   "original_size": 15478,
-   "sha256": "3011cd6aeedaec7d8ec2c2829204acba0926b5705c6156dee92e5d94c13c5e28",
-   "method": "bytes",
-   "pad_bits": 1,
-   "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/vip.audiotruyenfull.org/Audio_Truy%E1%BB%87n_Full.icon.png"
   },
   {
    "name": "Truyện Mơ",
@@ -1744,26 +1704,6 @@
    "method": "bytes",
    "pad_bits": 2,
    "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/monkeydd.com/MonkeyD.icon.png"
-  },
-  {
-   "name": "AkayTruyen",
-   "website": "akaytruyen.com",
-   "website_url": "https://akaytruyen.com",
-   "author": "ivanzzz",
-   "version": 20,
-   "type": "novel",
-   "category": "truyenchu",
-   "description": "Doc truyen tai AkayTruyen",
-   "locale": "vi_VN",
-   "file": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.zip.mahoa.txt",
-   "download_link": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/akaytruyen.com/AkayTruyen.zip.mahoa.txt",
-   "size": 93044,
-   "original_file": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.zip",
-   "original_size": 29076,
-   "sha256": "3e210b3715c3cdd02d756fcef0b4bf74d4908ca550c12caf8eb0e0ddf104a2f1",
-   "method": "bytes",
-   "pad_bits": 2,
-   "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyenchu/akaytruyen.com/AkayTruyen.icon.png"
   },
   {
    "name": "Tiên Vực",
