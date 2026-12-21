@@ -297,7 +297,7 @@
  },
  {
   "path": "Extensions/truyenchu.json",
-  "size": 51398
+  "size": 48609
  },
  {
   "path": "Extensions/truyenchu/Kho Truyện NovelBook/KhoTruyenNovelBook.icon.png",
@@ -310,18 +310,6 @@
  {
   "path": "Extensions/truyenchu/Kho Truyện NovelBook/KhoTruyenNovelBook.zip.mahoa.txt",
   "size": 65704
- },
- {
-  "path": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.icon.png",
-  "size": 19480
- },
- {
-  "path": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.json.mahoa.txt",
-  "size": 1296
- },
- {
-  "path": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.zip.mahoa.txt",
-  "size": 93044
  },
  {
   "path": "Extensions/truyenchu/android.lonoapp.net/APP_MTC.icon.png",
@@ -442,18 +430,6 @@
  {
   "path": "Extensions/truyenchu/hongtrateam.com/Hong_Tra_Team.zip.mahoa.txt",
   "size": 998856
- },
- {
-  "path": "Extensions/truyenchu/isach.info/iSach.icon.png",
-  "size": 8515
- },
- {
-  "path": "Extensions/truyenchu/isach.info/iSach.json.mahoa.txt",
-  "size": 1186
- },
- {
-  "path": "Extensions/truyenchu/isach.info/iSach.zip.mahoa.txt",
-  "size": 43310
  },
  {
   "path": "Extensions/truyenchu/khotruyenchu.fun [B]/Kho_Truyện_Chữ.icon.png",
@@ -864,18 +840,6 @@
   "size": 1247744
  },
  {
-  "path": "Extensions/truyenchu/vip.audiotruyenfull.org/Audio_Truyện_Full.icon.png",
-  "size": 24308
- },
- {
-  "path": "Extensions/truyenchu/vip.audiotruyenfull.org/Audio_Truyện_Full.json.mahoa.txt",
-  "size": 1376
- },
- {
-  "path": "Extensions/truyenchu/vip.audiotruyenfull.org/Audio_Truyện_Full.zip.mahoa.txt",
-  "size": 49530
- },
- {
   "path": "Extensions/truyenchu/vivutruyen.net/Vivu_Truyện.icon.png",
   "size": 1557
  },
@@ -1281,11 +1245,11 @@
  },
  {
   "path": "ext.json",
-  "size": 85491
+  "size": 82702
  },
  {
   "path": "manifest.json",
-  "size": 76777
+  "size": 74716
  },
  {
   "path": "tts.json",
