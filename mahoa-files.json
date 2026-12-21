@@ -297,7 +297,7 @@
  },
  {
   "path": "Extensions/truyenchu.json",
-  "size": 47945
+  "size": 50527
  },
  {
   "path": "Extensions/truyenchu/Kho Truyện NovelBook/KhoTruyenNovelBook.icon.png",
@@ -310,6 +310,18 @@
  {
   "path": "Extensions/truyenchu/Kho Truyện NovelBook/KhoTruyenNovelBook.zip.mahoa.txt",
   "size": 65704
+ },
+ {
+  "path": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.icon.png",
+  "size": 19480
+ },
+ {
+  "path": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.json.mahoa.txt",
+  "size": 1296
+ },
+ {
+  "path": "Extensions/truyenchu/akaytruyen.com/AkayTruyen.zip.mahoa.txt",
+  "size": 93044
  },
  {
   "path": "Extensions/truyenchu/android.lonoapp.net/APP_MTC.icon.png",
@@ -421,15 +433,15 @@
  },
  {
   "path": "Extensions/truyenchu/isach.info/iSach.icon.png",
-  "size": 15711
+  "size": 8515
  },
  {
   "path": "Extensions/truyenchu/isach.info/iSach.json.mahoa.txt",
-  "size": 1022
+  "size": 1186
  },
  {
   "path": "Extensions/truyenchu/isach.info/iSach.zip.mahoa.txt",
-  "size": 46442
+  "size": 43310
  },
  {
   "path": "Extensions/truyenchu/khotruyenchu.fun [B]/Kho_Truyện_Chữ.icon.png",
@@ -514,6 +526,18 @@
  {
   "path": "Extensions/truyenchu/metruyensangtac.vn/MeTruyenSangTac.zip.mahoa.txt",
   "size": 2677620
+ },
+ {
+  "path": "Extensions/truyenchu/monkeydd.com/MonkeyD.icon.png",
+  "size": 41504
+ },
+ {
+  "path": "Extensions/truyenchu/monkeydd.com/MonkeyD.json.mahoa.txt",
+  "size": 1222
+ },
+ {
+  "path": "Extensions/truyenchu/monkeydd.com/MonkeyD.zip.mahoa.txt",
+  "size": 145716
  },
  {
   "path": "Extensions/truyenchu/mottruyen.app/Mọt_Truyện.icon.png",
@@ -610,6 +634,18 @@
  {
   "path": "Extensions/truyenchu/tangthuvien.org/Tàng_Thư_Viện_ORG.zip.mahoa.txt",
   "size": 212984
+ },
+ {
+  "path": "Extensions/truyenchu/tienvuc.me/Tiên_Vực.icon.png",
+  "size": 16206
+ },
+ {
+  "path": "Extensions/truyenchu/tienvuc.me/Tiên_Vực.json.mahoa.txt",
+  "size": 1257
+ },
+ {
+  "path": "Extensions/truyenchu/tienvuc.me/Tiên_Vực.zip.mahoa.txt",
+  "size": 78254
  },
  {
   "path": "Extensions/truyenchu/truyenc.com/TruyenC.icon.png",
@@ -1233,11 +1269,11 @@
  },
  {
   "path": "ext.json",
-  "size": 82038
+  "size": 84620
  },
  {
   "path": "manifest.json",
-  "size": 74152
+  "size": 76134
  },
  {
   "path": "tts.json",
