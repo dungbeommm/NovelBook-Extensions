@@ -2,9 +2,9 @@
  "source_bucket": "uri410/NovelBook_Extend",
  "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
  "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
- "encoded_file_count": 219,
- "total_size_source": 1645773172,
- "total_size_encoded": 5266479800,
+ "encoded_file_count": 209,
+ "total_size_source": 1645373653,
+ "total_size_encoded": 5265201102,
  "files": [
   {
    "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
@@ -916,75 +916,21 @@
    "pad_bits": null
   },
   {
-   "source_path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.zip",
-   "encoded_path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.zip.mahoa.txt",
-   "method": "bytes",
-   "size_source": 62282,
-   "size_encoded": 199304,
-   "sha256": "70a044f4481594a6a062028628ddcc90e3f59c409c17c51ec7e52742fc967e3e",
-   "pad_bits": 4
-  },
-  {
-   "source_path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.json",
-   "encoded_path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.json.mahoa.txt",
-   "method": "text",
-   "size_source": 382,
-   "size_encoded": 1235,
-   "sha256": "841e1795c79eefc32bf66877df2543fca3230b8ca7e41adbfe264b7d4adb0223",
-   "pad_bits": null
-  },
-  {
-   "source_path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.zip",
-   "encoded_path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.zip.mahoa.txt",
-   "method": "bytes",
-   "size_source": 8200,
-   "size_encoded": 26240,
-   "sha256": "2c25044f09cac8046920e68c73bcf376e87762333d572102436fee1e0d43aefb",
-   "pad_bits": 0
-  },
-  {
-   "source_path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.json",
-   "encoded_path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.json.mahoa.txt",
-   "method": "text",
-   "size_source": 383,
-   "size_encoded": 1281,
-   "sha256": "ee85a3739fad6e9d9d6ae261b1abf84431caa1b59e562cf9d2947545365fc5cc",
-   "pad_bits": null
-  },
-  {
    "source_path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.zip",
    "encoded_path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 20135,
-   "size_encoded": 64432,
-   "sha256": "72478ce5c7750d729ed182161cb34ac1b33fdb725096877ca08197f013c06702",
-   "pad_bits": 0
+   "size_source": 20156,
+   "size_encoded": 64500,
+   "sha256": "84f2f78422231384e8a6b6955ff8b8748ee1babdbc4b3524e1cb1aeea8bf049a",
+   "pad_bits": 2
   },
   {
    "source_path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.json",
    "encoded_path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.json.mahoa.txt",
    "method": "text",
-   "size_source": 395,
-   "size_encoded": 1332,
-   "sha256": "b7cba82c6cc9aad043c9d7992a20c1d487b3cb0628b1fd5e436b3ef7b6557948",
-   "pad_bits": null
-  },
-  {
-   "source_path": "Extensions/truyentranh/qadcuteo.cc/QA_C.zip",
-   "encoded_path": "Extensions/truyentranh/qadcuteo.cc/QA_C.zip.mahoa.txt",
-   "method": "bytes",
-   "size_source": 61741,
-   "size_encoded": 197572,
-   "sha256": "935254102c5717a9cc7c3cd1d4008e187964114dcab5fc345edae8daab7ba999",
-   "pad_bits": 2
-  },
-  {
-   "source_path": "Extensions/truyentranh/qadcuteo.cc/QA_C.json",
-   "encoded_path": "Extensions/truyentranh/qadcuteo.cc/QA_C.json.mahoa.txt",
-   "method": "text",
-   "size_source": 341,
-   "size_encoded": 1129,
-   "sha256": "84914312f40fb8a3710537ef4a56444b412e85e9ab5ef3c9a158f604aed51b5c",
+   "size_source": 406,
+   "size_encoded": 1388,
+   "sha256": "bc0e5734758483093822c9dd7bcd89322fe0cccb1e33475218003c34c8cd8842",
    "pad_bits": null
   },
   {
@@ -1024,39 +970,21 @@
    "pad_bits": null
   },
   {
-   "source_path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.zip",
-   "encoded_path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.zip.mahoa.txt",
-   "method": "bytes",
-   "size_source": 50888,
-   "size_encoded": 162842,
-   "sha256": "c841df852e702a4450999528b8cb7e250c6d17ceb9d8be539c1b23e63024575b",
-   "pad_bits": 1
-  },
-  {
-   "source_path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.json",
-   "encoded_path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.json.mahoa.txt",
-   "method": "text",
-   "size_source": 386,
-   "size_encoded": 1349,
-   "sha256": "49098a425745a83c1980511e0106f3aaf1b9792304300f2a446ccfa99dcfbcdd",
-   "pad_bits": null
-  },
-  {
    "source_path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.zip",
    "encoded_path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 116778,
-   "size_encoded": 373690,
-   "sha256": "636f3decedfc863d31f7994475981ab210a174e1824440fa031b41a31efb974b",
-   "pad_bits": 1
+   "size_source": 117601,
+   "size_encoded": 376324,
+   "sha256": "7a43f47b11b2f118dacf819a461693287544b352b6eef176b2e063b31a1997db",
+   "pad_bits": 2
   },
   {
    "source_path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.json",
    "encoded_path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.json.mahoa.txt",
    "method": "text",
-   "size_source": 377,
-   "size_encoded": 1283,
-   "sha256": "8ed51a25a4981c83063c47d5287990bbb0886d97c6198fd39f7ec0baa1ffcce5",
+   "size_source": 388,
+   "size_encoded": 1320,
+   "sha256": "d1a7e4095cadbd9cf82d91b351f256a092c89125f6064420e8a2aad730153f67",
    "pad_bits": null
   },
   {
@@ -1150,57 +1078,39 @@
    "pad_bits": null
   },
   {
-   "source_path": "Extensions/truyentranh/otruyen.cc/OTruyen.zip",
-   "encoded_path": "Extensions/truyentranh/otruyen.cc/OTruyen.zip.mahoa.txt",
-   "method": "bytes",
-   "size_source": 22604,
-   "size_encoded": 72334,
-   "sha256": "7cc294dddef0abee459b572779bb17ad0071a8812dabce65d8a7146727a53c10",
-   "pad_bits": 3
-  },
-  {
-   "source_path": "Extensions/truyentranh/otruyen.cc/OTruyen.json",
-   "encoded_path": "Extensions/truyentranh/otruyen.cc/OTruyen.json.mahoa.txt",
-   "method": "text",
-   "size_source": 347,
-   "size_encoded": 1167,
-   "sha256": "d29f4634538ce4829d58856b32b7eb7c54b115985b2e0ebd2a81baea856b4011",
-   "pad_bits": null
-  },
-  {
    "source_path": "Extensions/truyentranh/truyendex.cc/TruyenDex.zip",
    "encoded_path": "Extensions/truyentranh/truyendex.cc/TruyenDex.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 13360,
-   "size_encoded": 42752,
-   "sha256": "781d20b8b49767b7a157088b6e112efc1ae399b41ff106075e9badeedcffe9fb",
-   "pad_bits": 0
+   "size_source": 13477,
+   "size_encoded": 43128,
+   "sha256": "14cae09d3d2f73afcf33330fc3c40b50f8ab1ae53e9dfe117755cb77b2518ff7",
+   "pad_bits": 4
   },
   {
    "source_path": "Extensions/truyentranh/truyendex.cc/TruyenDex.json",
    "encoded_path": "Extensions/truyentranh/truyendex.cc/TruyenDex.json.mahoa.txt",
    "method": "text",
-   "size_source": 369,
-   "size_encoded": 1253,
-   "sha256": "52b2ddac041553199682ea0f2193a6798fbcb25e4468defebfc0abbace9d87aa",
+   "size_source": 382,
+   "size_encoded": 1300,
+   "sha256": "92823e006434921052d711ce37e72ad09f056297d362e7dacdbf6871c0701ebd",
    "pad_bits": null
   },
   {
    "source_path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.zip",
    "encoded_path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 167609,
-   "size_encoded": 536350,
-   "sha256": "f4b160a02be66330850772780a956e981e5a29597742a5e44f235addf6db5549",
-   "pad_bits": 3
+   "size_source": 34672,
+   "size_encoded": 110952,
+   "sha256": "5fcfdc49238e9ff83f5d657333b26c037737eee64869cdc35ac4883bb21ff2be",
+   "pad_bits": 4
   },
   {
    "source_path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.json",
    "encoded_path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.json.mahoa.txt",
    "method": "text",
-   "size_source": 378,
-   "size_encoded": 1287,
-   "sha256": "838639d2e2b5fe6daf6c1781b6c75da79bbfb28a9c548719c40d0edfb64f07d0",
+   "size_source": 382,
+   "size_encoded": 1302,
+   "sha256": "375fd9be9b9732be58d0dff2848e51da299f53a0c1a637d57eee4a7b211a74e1",
    "pad_bits": null
   },
   {
@@ -1297,18 +1207,18 @@
    "source_path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.zip",
    "encoded_path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 89887,
-   "size_encoded": 287640,
-   "sha256": "d24d4fffd4307d4eb25773a4beae5b4cc1cd636fb36e8cddd3820e69826873c4",
-   "pad_bits": 4
+   "size_source": 29858,
+   "size_encoded": 95546,
+   "sha256": "38cf429829c149bde9852fde6412ef515214c426e009f0919cf6208146749c07",
+   "pad_bits": 1
   },
   {
    "source_path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.json",
    "encoded_path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.json.mahoa.txt",
    "method": "text",
-   "size_source": 417,
-   "size_encoded": 1431,
-   "sha256": "591f87699b6a3a64d7bc17241f46805038797eaa0c3463750b445cadecb6f86a",
+   "size_source": 418,
+   "size_encoded": 1445,
+   "sha256": "9e84543b1f15497ae94f8361821fa2b878798ebd8c3adc0174143f946e0d75dc",
    "pad_bits": null
   },
   {
