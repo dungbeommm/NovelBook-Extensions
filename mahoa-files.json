@@ -901,7 +901,7 @@
  },
  {
   "path": "Extensions/truyentranh.json",
-  "size": 26029
+  "size": 21687
  },
  {
   "path": "Extensions/truyentranh/baotangtruyen32.top/B_o_T_ng_Truy_n.icon.png",
@@ -926,18 +926,6 @@
  {
   "path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.zip.mahoa.txt",
   "size": 43082
- },
- {
-  "path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.icon.png",
-  "size": 21356
- },
- {
-  "path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.json.mahoa.txt",
-  "size": 1235
- },
- {
-  "path": "Extensions/truyentranh/docgiaso1.com/c_gi_s_1.zip.mahoa.txt",
-  "size": 199304
  },
  {
   "path": "Extensions/truyentranh/goctruyentranhvui17.com/goctruyentranhvui17.icon.png",
@@ -1053,35 +1041,11 @@
  },
  {
   "path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.json.mahoa.txt",
-  "size": 1431
+  "size": 1445
  },
  {
   "path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.zip.mahoa.txt",
-  "size": 287640
- },
- {
-  "path": "Extensions/truyentranh/otruyen.cc/OTruyen.icon.png",
-  "size": 15543
- },
- {
-  "path": "Extensions/truyentranh/otruyen.cc/OTruyen.json.mahoa.txt",
-  "size": 1167
- },
- {
-  "path": "Extensions/truyentranh/otruyen.cc/OTruyen.zip.mahoa.txt",
-  "size": 72334
- },
- {
-  "path": "Extensions/truyentranh/qadcuteo.cc/QA_C.icon.png",
-  "size": 56358
- },
- {
-  "path": "Extensions/truyentranh/qadcuteo.cc/QA_C.json.mahoa.txt",
-  "size": 1129
- },
- {
-  "path": "Extensions/truyentranh/qadcuteo.cc/QA_C.zip.mahoa.txt",
-  "size": 197572
+  "size": 95546
  },
  {
   "path": "Extensions/truyentranh/teamsany.com/Sany_Team.icon.png",
@@ -1096,28 +1060,16 @@
   "size": 1249290
  },
  {
-  "path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.icon.png",
-  "size": 2908
- },
- {
-  "path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.json.mahoa.txt",
-  "size": 1281
- },
- {
-  "path": "Extensions/truyentranh/toptruyentv.net/Top_Truyen.zip.mahoa.txt",
-  "size": 26240
- },
- {
   "path": "Extensions/truyentranh/truyendex.cc/TruyenDex.icon.png",
   "size": 4239
  },
  {
   "path": "Extensions/truyentranh/truyendex.cc/TruyenDex.json.mahoa.txt",
-  "size": 1253
+  "size": 1300
  },
  {
   "path": "Extensions/truyentranh/truyendex.cc/TruyenDex.zip.mahoa.txt",
-  "size": 42752
+  "size": 43128
  },
  {
   "path": "Extensions/truyentranh/truyendexforiu-eqb2ezyxc-pendragon10.vercel.app/TruyenDexForIu.icon.png",
@@ -1144,18 +1096,6 @@
   "size": 30384
  },
  {
-  "path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.icon.png",
-  "size": 2860
- },
- {
-  "path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.json.mahoa.txt",
-  "size": 1349
- },
- {
-  "path": "Extensions/truyentranh/truyenhay24h.net/truyenhay24h.zip.mahoa.txt",
-  "size": 162842
- },
- {
   "path": "Extensions/truyentranh/truyenlh.com/Truy_n_Tranh_LH.icon.png",
   "size": 3350
  },
@@ -1173,11 +1113,11 @@
  },
  {
   "path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.json.mahoa.txt",
-  "size": 1332
+  "size": 1388
  },
  {
   "path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.zip.mahoa.txt",
-  "size": 64432
+  "size": 64500
  },
  {
   "path": "Extensions/truyentranh/truyentuoitho.com/truyentuoitho.icon.png",
@@ -1209,11 +1149,11 @@
  },
  {
   "path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.json.mahoa.txt",
-  "size": 1283
+  "size": 1320
  },
  {
   "path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.zip.mahoa.txt",
-  "size": 373690
+  "size": 376324
  },
  {
   "path": "Extensions/truyentranh/umetruyenz.org/U_M_Truy_n.icon.png",
@@ -1229,15 +1169,15 @@
  },
  {
   "path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.icon.png",
-  "size": 49306
+  "size": 27945
  },
  {
   "path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.json.mahoa.txt",
-  "size": 1287
+  "size": 1302
  },
  {
   "path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.zip.mahoa.txt",
-  "size": 536350
+  "size": 110952
  },
  {
   "path": "README_MAHOA.md",
@@ -1245,11 +1185,11 @@
  },
  {
   "path": "ext.json",
-  "size": 82702
+  "size": 78360
  },
  {
   "path": "manifest.json",
-  "size": 74716
+  "size": 71373
  },
  {
   "path": "tts.json",
