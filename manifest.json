@@ -3,8 +3,8 @@
  "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
  "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
  "encoded_file_count": 209,
- "total_size_source": 1645373653,
- "total_size_encoded": 5265201102,
+ "total_size_source": 1644772315,
+ "total_size_encoded": 5263276823,
  "files": [
   {
    "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
@@ -883,18 +883,18 @@
    "source_path": "Extensions/truyentranh/truyengg.com/Truy_n_GG.zip",
    "encoded_path": "Extensions/truyentranh/truyengg.com/Truy_n_GG.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 9495,
-   "size_encoded": 30384,
-   "sha256": "b448aea7930c545af193a1796e18e63befc4634a54df8f4150086e17084584f5",
-   "pad_bits": 0
+   "size_source": 14073,
+   "size_encoded": 45034,
+   "sha256": "d792e737f3ad46ba01dfbdf886cc11e3932141a8ea96cc0c761dd69dbc22f79b",
+   "pad_bits": 1
   },
   {
    "source_path": "Extensions/truyentranh/truyengg.com/Truy_n_GG.json",
    "encoded_path": "Extensions/truyentranh/truyengg.com/Truy_n_GG.json.mahoa.txt",
    "method": "text",
-   "size_source": 365,
-   "size_encoded": 1209,
-   "sha256": "605ebc845a1282c7706d1ee25ed6a89ed161cf74975a35cfa9f9dfcd4fc71e75",
+   "size_source": 367,
+   "size_encoded": 1223,
+   "sha256": "51f74aa3040365b13b4e87ff62701b98552c5fff38ef8c5eb972cf7018966af0",
    "pad_bits": null
   },
   {
@@ -955,27 +955,27 @@
    "source_path": "Extensions/truyentranh/goctruyentranhvui17.com/goctruyentranhvui17.zip",
    "encoded_path": "Extensions/truyentranh/goctruyentranhvui17.com/goctruyentranhvui17.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 32785,
-   "size_encoded": 104912,
-   "sha256": "0b79a6b945cfa0cc2a125ea6eb41d1f38bd074b50c16df7fe6a06db1121fcacc",
-   "pad_bits": 0
+   "size_source": 59501,
+   "size_encoded": 190404,
+   "sha256": "6bb242b0ab796b6b4c6d6cf26120567819312c8503bd969fa39ea049496b0a7c",
+   "pad_bits": 2
   },
   {
    "source_path": "Extensions/truyentranh/goctruyentranhvui17.com/goctruyentranhvui17.json",
    "encoded_path": "Extensions/truyentranh/goctruyentranhvui17.com/goctruyentranhvui17.json.mahoa.txt",
    "method": "text",
-   "size_source": 442,
-   "size_encoded": 1571,
-   "sha256": "9b9891abea8d6f8d9a98aae47ac140dc09ab5b36b88de905bb8ed726f0f62753",
+   "size_source": 454,
+   "size_encoded": 1612,
+   "sha256": "c3d377df4c1f4229c059df7e5136c3e1f7e68f0f7909750aa9c7a9b56d76cdcd",
    "pad_bits": null
   },
   {
    "source_path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.zip",
    "encoded_path": "Extensions/truyentranh/tuthienbao.com/tuthienbao.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 117601,
-   "size_encoded": 376324,
-   "sha256": "7a43f47b11b2f118dacf819a461693287544b352b6eef176b2e063b31a1997db",
+   "size_source": 118531,
+   "size_encoded": 379300,
+   "sha256": "7b1481d5bbd9f65243619cc2759784fbd4030920310bdba2c3523f81101b359f",
    "pad_bits": 2
   },
   {
@@ -984,7 +984,7 @@
    "method": "text",
    "size_source": 388,
    "size_encoded": 1320,
-   "sha256": "d1a7e4095cadbd9cf82d91b351f256a092c89125f6064420e8a2aad730153f67",
+   "sha256": "227ecb7b46bafc8e0ed540f7ae76c290e93a9a02493649e534567115f5b4c656",
    "pad_bits": null
   },
   {
@@ -1009,18 +1009,18 @@
    "source_path": "Extensions/truyentranh/moetruyen.net/MoeTruyen.zip",
    "encoded_path": "Extensions/truyentranh/moetruyen.net/MoeTruyen.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 34110,
-   "size_encoded": 109152,
-   "sha256": "65791ecae4ec31ab68cb570dc2dae0dbdc43710bb9be0a7c5b317a6cc969331e",
-   "pad_bits": 0
+   "size_source": 34808,
+   "size_encoded": 111386,
+   "sha256": "ef212dd02d43a3125b0972f514eea95665d27037cd284a823e5bd0b63996f8fb",
+   "pad_bits": 1
   },
   {
    "source_path": "Extensions/truyentranh/moetruyen.net/MoeTruyen.json",
    "encoded_path": "Extensions/truyentranh/moetruyen.net/MoeTruyen.json.mahoa.txt",
    "method": "text",
-   "size_source": 361,
-   "size_encoded": 1223,
-   "sha256": "5e09652f40cc89d3db922efeeb09aac25418d117d5b164deb7b3c15277b9f70d",
+   "size_source": 363,
+   "size_encoded": 1226,
+   "sha256": "4afd8425af5cc363c38b6b89a306108cfb98e55b2540b3cb56e3f826fedf641b",
    "pad_bits": null
   },
   {
@@ -1045,36 +1045,36 @@
    "source_path": "Extensions/truyentranh/mangaball.net/MangaBall.zip",
    "encoded_path": "Extensions/truyentranh/mangaball.net/MangaBall.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 672076,
-   "size_encoded": 2150644,
-   "sha256": "72716c2cfc849a7e542229b08774ea61e972b572b30a86f56f391189667a3a88",
-   "pad_bits": 2
+   "size_source": 30017,
+   "size_encoded": 96056,
+   "sha256": "f5be00be818312ce682e7cc8517912d19b87c85160ee284ab80488f2324b54f4",
+   "pad_bits": 4
   },
   {
    "source_path": "Extensions/truyentranh/mangaball.net/MangaBall.json",
    "encoded_path": "Extensions/truyentranh/mangaball.net/MangaBall.json.mahoa.txt",
    "method": "text",
-   "size_source": 364,
-   "size_encoded": 1235,
-   "sha256": "a4ee15759f3fa3b72eb3ebbf214a4e5a86ef1cae84f6b578c074033b084cd943",
+   "size_source": 369,
+   "size_encoded": 1250,
+   "sha256": "aad3c752066cc658cab122ccf49ce2e5f84e5e0bc18f6b39eca80fb17417d9a1",
    "pad_bits": null
   },
   {
    "source_path": "Extensions/truyentranh/municipiodaboavista.com/municipiodaboavista.com.zip",
    "encoded_path": "Extensions/truyentranh/municipiodaboavista.com/municipiodaboavista.com.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 9492,
-   "size_encoded": 30376,
-   "sha256": "a54e44b23ddaf85cd2b45fa5a081b0edfe3ec695eb5b73b9718196d22713cd3a",
-   "pad_bits": 4
+   "size_source": 14874,
+   "size_encoded": 47598,
+   "sha256": "344693e3608fd318b30691d9657450d3517a70acc96c8a7df3283ce6cd457ee9",
+   "pad_bits": 3
   },
   {
    "source_path": "Extensions/truyentranh/municipiodaboavista.com/municipiodaboavista.com.json",
    "encoded_path": "Extensions/truyentranh/municipiodaboavista.com/municipiodaboavista.com.json.mahoa.txt",
    "method": "text",
-   "size_source": 454,
-   "size_encoded": 1585,
-   "sha256": "4e62db342c4740dcbb8ef31a8e7101bf599d351df693812c11c07073c64cae72",
+   "size_source": 455,
+   "size_encoded": 1586,
+   "sha256": "52ba07023c0973bcebd186b7fcfc0b3cf7775cd54d1bfc224f18875cf2408496",
    "pad_bits": null
   },
   {
@@ -1171,18 +1171,18 @@
    "source_path": "Extensions/truyentranh/lxmanga.my/LXManga.zip",
    "encoded_path": "Extensions/truyentranh/lxmanga.my/LXManga.zip.mahoa.txt",
    "method": "bytes",
-   "size_source": 19022,
-   "size_encoded": 60872,
-   "sha256": "4f8c5885a7c2f3e9715ab9910a988601779e471d1c94cff1c708dce674fc4d78",
-   "pad_bits": 4
+   "size_source": 21413,
+   "size_encoded": 68522,
+   "sha256": "5fdc4c701c5cf9035c277243018053f453c2ea3ff2dca5b79518b0d4a440fd66",
+   "pad_bits": 1
   },
   {
    "source_path": "Extensions/truyentranh/lxmanga.my/LXManga.json",
    "encoded_path": "Extensions/truyentranh/lxmanga.my/LXManga.json.mahoa.txt",
    "method": "text",
-   "size_source": 348,
-   "size_encoded": 1169,
-   "sha256": "3c15113542d9fd154a08f84c1e28e4170d43ab3477212a1ee488f1b294951250",
+   "size_source": 352,
+   "size_encoded": 1180,
+   "sha256": "e10bd10ebe0cfe0989048fcc2c22fa2433929e9493f017c2d13d94368912be9c",
    "pad_bits": null
   },
   {
