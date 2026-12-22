@@ -901,7 +901,19 @@
  },
  {
   "path": "Extensions/truyentranh.json",
-  "size": 56057
+  "size": 60691
+ },
+ {
+  "path": "Extensions/truyentranh/3hentai.net/3Hentai.icon.png",
+  "size": 12216
+ },
+ {
+  "path": "Extensions/truyentranh/3hentai.net/3Hentai.json.mahoa.txt",
+  "size": 1238
+ },
+ {
+  "path": "Extensions/truyentranh/3hentai.net/3Hentai.zip.mahoa.txt",
+  "size": 101592
  },
  {
   "path": "Extensions/truyentranh/baotangtruyen32.top/B_o_T_ng_Truy_n.icon.png",
@@ -986,6 +998,18 @@
  {
   "path": "Extensions/truyentranh/fapmanga.com/FapManga.zip.mahoa.txt",
   "size": 104266
+ },
+ {
+  "path": "Extensions/truyentranh/globalcomix.com/GlobalComix.icon.png",
+  "size": 11574
+ },
+ {
+  "path": "Extensions/truyentranh/globalcomix.com/GlobalComix.json.mahoa.txt",
+  "size": 1336
+ },
+ {
+  "path": "Extensions/truyentranh/globalcomix.com/GlobalComix.zip.mahoa.txt",
+  "size": 99066
  },
  {
   "path": "Extensions/truyentranh/goctruyentranhvui17.com/goctruyentranhvui17.icon.png",
@@ -1384,6 +1408,18 @@
   "size": 251528
  },
  {
+  "path": "Extensions/truyentranh/teletruyen.com/TeleTruyen.icon.png",
+  "size": 32351
+ },
+ {
+  "path": "Extensions/truyentranh/teletruyen.com/TeleTruyen.json.mahoa.txt",
+  "size": 1308
+ },
+ {
+  "path": "Extensions/truyentranh/teletruyen.com/TeleTruyen.zip.mahoa.txt",
+  "size": 166286
+ },
+ {
   "path": "Extensions/truyentranh/thienthaitruyen17.com/ThienThaiTruyen.icon.png",
   "size": 28893
  },
@@ -1516,6 +1552,18 @@
   "size": 137998
  },
  {
+  "path": "Extensions/truyentranh/truyentvn.net/TruyenTVN.icon.png",
+  "size": 11970
+ },
+ {
+  "path": "Extensions/truyentranh/truyentvn.net/TruyenTVN.json.mahoa.txt",
+  "size": 1280
+ },
+ {
+  "path": "Extensions/truyentranh/truyentvn.net/TruyenTVN.zip.mahoa.txt",
+  "size": 100704
+ },
+ {
   "path": "Extensions/truyentranh/truyenvn.my/TruyenVN.icon.png",
   "size": 9929
  },
@@ -1588,6 +1636,18 @@
   "size": 198634
  },
  {
+  "path": "Extensions/truyentranh/vinahentai.love/VinaHentai.icon.png",
+  "size": 42460
+ },
+ {
+  "path": "Extensions/truyentranh/vinahentai.love/VinaHentai.json.mahoa.txt",
+  "size": 1324
+ },
+ {
+  "path": "Extensions/truyentranh/vinahentai.love/VinaHentai.zip.mahoa.txt",
+  "size": 198632
+ },
+ {
   "path": "Extensions/truyentranh/vitruyen1.com/ViTruyen.icon.png",
   "size": 16605
  },
@@ -1629,11 +1689,11 @@
  },
  {
   "path": "ext.json",
-  "size": 112731
+  "size": 117365
  },
  {
   "path": "manifest.json",
-  "size": 96830
+  "size": 100209
  },
  {
   "path": "tts.json",
