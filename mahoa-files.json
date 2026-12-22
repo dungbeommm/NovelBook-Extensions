@@ -901,7 +901,7 @@
  },
  {
   "path": "Extensions/truyentranh.json",
-  "size": 56033
+  "size": 56057
  },
  {
   "path": "Extensions/truyentranh/baotangtruyen32.top/B_o_T_ng_Truy_n.icon.png",
@@ -929,15 +929,15 @@
  },
  {
   "path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.icon.png",
-  "size": 3898
+  "size": 11311
  },
  {
   "path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.json.mahoa.txt",
-  "size": 1277
+  "size": 1276
  },
  {
   "path": "Extensions/truyentranh/cuutruyen.net/C_u_Truy_n.zip.mahoa.txt",
-  "size": 43082
+  "size": 102970
  },
  {
   "path": "Extensions/truyentranh/damconuong.cafe/DamCoNuong.icon.png",
@@ -1145,27 +1145,27 @@
  },
  {
   "path": "Extensions/truyentranh/mangaball.net/MangaBall.icon.png",
-  "size": 23319
+  "size": 38065
  },
  {
   "path": "Extensions/truyentranh/mangaball.net/MangaBall.json.mahoa.txt",
-  "size": 1250
+  "size": 1281
  },
  {
   "path": "Extensions/truyentranh/mangaball.net/MangaBall.zip.mahoa.txt",
-  "size": 96056
+  "size": 184554
  },
  {
   "path": "Extensions/truyentranh/mangadex.org/MangaDex.icon.png",
-  "size": 2875
+  "size": 4645
  },
  {
   "path": "Extensions/truyentranh/mangadex.org/MangaDex.json.mahoa.txt",
-  "size": 1238
+  "size": 1252
  },
  {
   "path": "Extensions/truyentranh/mangadex.org/MangaDex.zip.mahoa.txt",
-  "size": 39224
+  "size": 77236
  },
  {
   "path": "Extensions/truyentranh/mangamori.dev/MangaMori.icon.png",
@@ -1301,15 +1301,15 @@
  },
  {
   "path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.icon.png",
-  "size": 25505
+  "size": 7781
  },
  {
   "path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.json.mahoa.txt",
-  "size": 1445
+  "size": 1471
  },
  {
   "path": "Extensions/truyentranh/nettruyen.org.uk/Nettruyen_Unofficial.zip.mahoa.txt",
-  "size": 95546
+  "size": 87466
  },
  {
   "path": "Extensions/truyentranh/nhaduong.com/Roads_Team.icon.png",
@@ -1373,15 +1373,15 @@
  },
  {
   "path": "Extensions/truyentranh/teamsany.com/Sany_Team.icon.png",
-  "size": 126054
+  "size": 58961
  },
  {
   "path": "Extensions/truyentranh/teamsany.com/Sany_Team.json.mahoa.txt",
-  "size": 1215
+  "size": 1257
  },
  {
   "path": "Extensions/truyentranh/teamsany.com/Sany_Team.zip.mahoa.txt",
-  "size": 1249290
+  "size": 251528
  },
  {
   "path": "Extensions/truyentranh/thienthaitruyen17.com/ThienThaiTruyen.icon.png",
@@ -1481,15 +1481,15 @@
  },
  {
   "path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.icon.png",
-  "size": 12502
+  "size": 25482
  },
  {
   "path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.json.mahoa.txt",
-  "size": 1388
+  "size": 1389
  },
  {
   "path": "Extensions/truyentranh/truyenqqko.com [hieu05]/Truy_n_QQ.zip.mahoa.txt",
-  "size": 64500
+  "size": 144036
  },
  {
   "path": "Extensions/truyentranh/truyentranhdammy.site/Truy_n_tranh__am_m.icon.png",
@@ -1505,15 +1505,15 @@
  },
  {
   "path": "Extensions/truyentranh/truyentuoitho.com/truyentuoitho.icon.png",
-  "size": 12869
+  "size": 23641
  },
  {
   "path": "Extensions/truyentranh/truyentuoitho.com/truyentuoitho.json.mahoa.txt",
-  "size": 1349
+  "size": 1392
  },
  {
   "path": "Extensions/truyentranh/truyentuoitho.com/truyentuoitho.zip.mahoa.txt",
-  "size": 408308
+  "size": 137998
  },
  {
   "path": "Extensions/truyentranh/truyenvn.my/TruyenVN.icon.png",
@@ -1613,15 +1613,15 @@
  },
  {
   "path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.icon.png",
-  "size": 27945
+  "size": 29196
  },
  {
   "path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.json.mahoa.txt",
-  "size": 1302
+  "size": 1330
  },
  {
   "path": "Extensions/truyentranh/zettruyen.africa/ZetTruyen.zip.mahoa.txt",
-  "size": 110952
+  "size": 156192
  },
  {
   "path": "README_MAHOA.md",
@@ -1629,7 +1629,7 @@
  },
  {
   "path": "ext.json",
-  "size": 112707
+  "size": 112731
  },
  {
   "path": "manifest.json",
