@@ -2,9 +2,9 @@
  "source_bucket": "uri410/NovelBook_Extend",
  "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
  "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
- "encoded_file_count": 283,
- "total_size_source": 1646242841,
- "total_size_encoded": 5267985923,
+ "encoded_file_count": 293,
+ "total_size_source": 1646452945,
+ "total_size_encoded": 5268658689,
  "files": [
   {
    "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
@@ -2551,6 +2551,96 @@
    "size_source": 396,
    "size_encoded": 1334,
    "sha256": "6dbaadf74a34de76b399450807f2d197e6a1ac17a32030620cb9455642ce5ff4",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/3hentai.net/3Hentai.zip",
+   "encoded_path": "Extensions/truyentranh/3hentai.net/3Hentai.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31747,
+   "size_encoded": 101592,
+   "sha256": "8147db58b1648fbefba1e7b6bf4c143b455134732c1a9f60f1550573d7af5989",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyentranh/3hentai.net/3Hentai.json",
+   "encoded_path": "Extensions/truyentranh/3hentai.net/3Hentai.json.mahoa.txt",
+   "method": "text",
+   "size_source": 361,
+   "size_encoded": 1238,
+   "sha256": "d53806169574da360083c59e8faa6acf50e15f9826b27625cdba91dcc479e121",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/globalcomix.com/GlobalComix.zip",
+   "encoded_path": "Extensions/truyentranh/globalcomix.com/GlobalComix.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 30958,
+   "size_encoded": 99066,
+   "sha256": "961df824e12c16636120592b05cf92056fde6641de97962cbd5dcda6b9e442c7",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/truyentranh/globalcomix.com/GlobalComix.json",
+   "encoded_path": "Extensions/truyentranh/globalcomix.com/GlobalComix.json.mahoa.txt",
+   "method": "text",
+   "size_source": 389,
+   "size_encoded": 1336,
+   "sha256": "c4be153f148a247d2847b2d76713b9c29b1c4a00f135193b980bab23d03935a4",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/teletruyen.com/TeleTruyen.zip",
+   "encoded_path": "Extensions/truyentranh/teletruyen.com/TeleTruyen.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 51964,
+   "size_encoded": 166286,
+   "sha256": "0a75da72b36821fb388ea934175c4b89461fc83be0767d844d89153280d289d5",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/truyentranh/teletruyen.com/TeleTruyen.json",
+   "encoded_path": "Extensions/truyentranh/teletruyen.com/TeleTruyen.json.mahoa.txt",
+   "method": "text",
+   "size_source": 382,
+   "size_encoded": 1308,
+   "sha256": "689d22997df671f595a3f469dff00af886bd8edcd8654d2e60c04c1fa220f08a",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyentvn.net/TruyenTVN.zip",
+   "encoded_path": "Extensions/truyentranh/truyentvn.net/TruyenTVN.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 31470,
+   "size_encoded": 100704,
+   "sha256": "aeee8fbe467abd99dcc6339c8e0c89bacd1e6836fe9282a53768a4b46c772979",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/truyentranh/truyentvn.net/TruyenTVN.json",
+   "encoded_path": "Extensions/truyentranh/truyentvn.net/TruyenTVN.json.mahoa.txt",
+   "method": "text",
+   "size_source": 375,
+   "size_encoded": 1280,
+   "sha256": "273d489723941575ce3a3a383548f89d41d7029d0c92f118d109df85a03f8122",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/truyentranh/vinahentai.love/VinaHentai.zip",
+   "encoded_path": "Extensions/truyentranh/vinahentai.love/VinaHentai.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 62072,
+   "size_encoded": 198632,
+   "sha256": "4b2646c9dbc6a7279b5e037c1369e542b744df5c7426b74051faab683794e0b4",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/truyentranh/vinahentai.love/VinaHentai.json",
+   "encoded_path": "Extensions/truyentranh/vinahentai.love/VinaHentai.json.mahoa.txt",
+   "method": "text",
+   "size_source": 386,
+   "size_encoded": 1324,
+   "sha256": "5fdc9a7c4ac88af8045544df6df368649ad82e934ff8a0adad2634dbc3570895",
    "pad_bits": null
   }
  ],
