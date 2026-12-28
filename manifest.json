@@ -2,9 +2,9 @@
  "source_bucket": "uri410/NovelBook_Extend",
  "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
  "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
- "encoded_file_count": 293,
- "total_size_source": 1646452945,
- "total_size_encoded": 5268658689,
+ "encoded_file_count": 295,
+ "total_size_source": 1646459014,
+ "total_size_encoded": 5268678175,
  "files": [
   {
    "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
@@ -2641,6 +2641,24 @@
    "size_source": 386,
    "size_encoded": 1324,
    "sha256": "5fdc9a7c4ac88af8045544df6df368649ad82e934ff8a0adad2634dbc3570895",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/kkphim.com/KKPhimVideo.zip",
+   "encoded_path": "Extensions/video/kkphim.com/KKPhimVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 5709,
+   "size_encoded": 18270,
+   "sha256": "b45a2f785eda88735007bb66938bb5a87190d2bbe4c4aaaff075c1ed9dd61973",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/video/kkphim.com/KKPhimVideo.json",
+   "encoded_path": "Extensions/video/kkphim.com/KKPhimVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 360,
+   "size_encoded": 1216,
+   "sha256": "403d4d3e254cdc4386e80b62c371bf78bd1db34d1926d4e6d8efafba86cf102b",
    "pad_bits": null
   }
  ],

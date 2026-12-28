@@ -3,7 +3,7 @@
  "type": "extensions",
  "encoded": true,
  "encoding": "novelbook_mahoa",
- "count": 124,
+ "count": 125,
  "items": [
   {
    "name": "Truyện Full",
@@ -2489,6 +2489,26 @@
    "pad_bits": 4,
    "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/truyentranh/vinahentai.love/VinaHentai.icon.png",
    "nsfw": true
+  },
+  {
+   "name": "KKPhim Video",
+   "website": "kkphim.com",
+   "website_url": "https://kkphim.com",
+   "author": "uri410",
+   "version": 2,
+   "type": "video",
+   "category": "video",
+   "description": "Xem phim KKPhim (API phimapi.com, phát m3u8 trực tiếp)",
+   "locale": "vi_VN",
+   "file": "Extensions/video/kkphim.com/KKPhimVideo.zip.mahoa.txt",
+   "download_link": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/video/kkphim.com/KKPhimVideo.zip.mahoa.txt",
+   "size": 18270,
+   "original_file": "Extensions/video/kkphim.com/KKPhimVideo.zip",
+   "original_size": 5709,
+   "sha256": "b45a2f785eda88735007bb66938bb5a87190d2bbe4c4aaaff075c1ed9dd61973",
+   "method": "bytes",
+   "pad_bits": 3,
+   "icon": "https://huggingface.co/buckets/uri410/NovelBook_Extend_MaHoa/resolve/Extensions/video/kkphim.com/KKPhimVideo.icon.png"
   }
  ]
 }
