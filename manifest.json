@@ -2,9 +2,9 @@
  "source_bucket": "uri410/NovelBook_Extend",
  "dest_bucket": "uri410/NovelBook_Extend_MaHoa",
  "encoding_table": "novelbook_mahoa (bản đã sửa, Young cung cấp 2026-12-04)",
- "encoded_file_count": 295,
- "total_size_source": 1646459014,
- "total_size_encoded": 5268678175,
+ "encoded_file_count": 349,
+ "total_size_source": 1646911113,
+ "total_size_encoded": 5270126843,
  "files": [
   {
    "source_path": "Extensions/StorySources/Kho Truyện NovelBook/KhoTruyenNovelBook.zip",
@@ -2659,6 +2659,492 @@
    "size_source": 360,
    "size_encoded": 1216,
    "sha256": "403d4d3e254cdc4386e80b62c371bf78bd1db34d1926d4e6d8efafba86cf102b",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/phimfun.net/PhimFunVideo.zip",
+   "encoded_path": "Extensions/video/phimfun.net/PhimFunVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 13692,
+   "size_encoded": 43816,
+   "sha256": "23cc08f3545a59fef552ab1090b63f3f49d6cf1493c9175859526f98a92a9dd7",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/video/phimfun.net/PhimFunVideo.json",
+   "encoded_path": "Extensions/video/phimfun.net/PhimFunVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 367,
+   "size_encoded": 1244,
+   "sha256": "92212731183e84e0bd115a637331c387e7831e81c5807493166ed317d58a032f",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/rophimz.org.vc/ShowboxVideo.zip",
+   "encoded_path": "Extensions/video/rophimz.org.vc/ShowboxVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 29727,
+   "size_encoded": 95128,
+   "sha256": "f48f33a0e716f033d9a896f490e0a395096fa87acc8c48d922e76bbecb633f55",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/video/rophimz.org.vc/ShowboxVideo.json",
+   "encoded_path": "Extensions/video/rophimz.org.vc/ShowboxVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 376,
+   "size_encoded": 1274,
+   "sha256": "3690da0eb98ae3a2aaf7671e041955fce12f90cf147530dfbf15ad188db46216",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/motchillr.nl/MotChillVideo.zip",
+   "encoded_path": "Extensions/video/motchillr.nl/MotChillVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 17894,
+   "size_encoded": 57262,
+   "sha256": "9cd39d8668cd8ae1b4faa085cd9cff4c4762884ecb7a4a1d2df2d9b9cb6881ec",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/video/motchillr.nl/MotChillVideo.json",
+   "encoded_path": "Extensions/video/motchillr.nl/MotChillVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 374,
+   "size_encoded": 1272,
+   "sha256": "49d5e5656468c5d6c3aad39a462b15cf07e79b6cb91d6be9effe47a89408ef22",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/vieflix.my/VieFlixVideo.zip",
+   "encoded_path": "Extensions/video/vieflix.my/VieFlixVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 21051,
+   "size_encoded": 67364,
+   "sha256": "253c081e66fffaa5eba58c6508af36ab42a81d0bbcabcc0837d4f9127dd1e9ec",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/video/vieflix.my/VieFlixVideo.json",
+   "encoded_path": "Extensions/video/vieflix.my/VieFlixVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 364,
+   "size_encoded": 1232,
+   "sha256": "3f19d09260d4b5eed2c00de3049f972f48d8f17e563b5812b6abe42a9fe934a0",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/vsmov.com/VSMOVVideo.zip",
+   "encoded_path": "Extensions/video/vsmov.com/VSMOVVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 15153,
+   "size_encoded": 48490,
+   "sha256": "05d0ad047518f79c558f13d46cd657887ed97e56eada69fbc602917f166574a9",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/video/vsmov.com/VSMOVVideo.json",
+   "encoded_path": "Extensions/video/vsmov.com/VSMOVVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 353,
+   "size_encoded": 1188,
+   "sha256": "fe81b619a7415806613ca5ec83d9d8a78426484eee32216cf6dbd7e0a20d0ff7",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/luphim.com/LuPhimVideo.zip",
+   "encoded_path": "Extensions/video/luphim.com/LuPhimVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 23036,
+   "size_encoded": 73716,
+   "sha256": "2ff0da6d4ec5f2641130d9ffe1336bd74177ff98bdf4dd2aed5dbd7b1a95e953",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/video/luphim.com/LuPhimVideo.json",
+   "encoded_path": "Extensions/video/luphim.com/LuPhimVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 360,
+   "size_encoded": 1216,
+   "sha256": "2f74075fbf70c69080a9d1d6da136428f4b131e7a6952d03f71bb3f2a3b6fee0",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/phimtv2.com/PhimTV2Video.zip",
+   "encoded_path": "Extensions/video/phimtv2.com/PhimTV2Video.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 9132,
+   "size_encoded": 29224,
+   "sha256": "ae966ec83d74d7e10026eac62beb7ad99b14cf328373202668a12eba504077ff",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/video/phimtv2.com/PhimTV2Video.json",
+   "encoded_path": "Extensions/video/phimtv2.com/PhimTV2Video.json.mahoa.txt",
+   "method": "text",
+   "size_source": 367,
+   "size_encoded": 1258,
+   "sha256": "fddbc28e02caf83e449e1d8bdcdc8db8005de51e934fe5538212111b4834e8a0",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/gamomephim.org/GMMPhimVideo.zip",
+   "encoded_path": "Extensions/video/gamomephim.org/GMMPhimVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 33109,
+   "size_encoded": 105950,
+   "sha256": "88d255104e71c6e77470ebbeda39e1111860f282f952eaf6bfe4fd6d50fde12d",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/video/gamomephim.org/GMMPhimVideo.json",
+   "encoded_path": "Extensions/video/gamomephim.org/GMMPhimVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 396,
+   "size_encoded": 1310,
+   "sha256": "2ea21adb7bdb79f253086fc9cf5e2058229e6db512dadc0b4eba3c7ab08bfc74",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/phimflex.com/PhimFlexVideo.zip",
+   "encoded_path": "Extensions/video/phimflex.com/PhimFlexVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 27261,
+   "size_encoded": 87236,
+   "sha256": "72e361e30813ad0736174ce7ec287f16ce0c513eb10909b86fd9e51d622b00f4",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/video/phimflex.com/PhimFlexVideo.json",
+   "encoded_path": "Extensions/video/phimflex.com/PhimFlexVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 374,
+   "size_encoded": 1272,
+   "sha256": "2289a7d4906b2690810d0d1b16b5ca8c7d57c202c43d715dac1bb33ff6adc4ae",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/netflixgc.com/NetflixGCVideo.zip",
+   "encoded_path": "Extensions/video/netflixgc.com/NetflixGCVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 15044,
+   "size_encoded": 48142,
+   "sha256": "3fd26ff29ad015ee0805e5e92eb62801fd3670c18af38a4cc554b39c883d45fa",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/video/netflixgc.com/NetflixGCVideo.json",
+   "encoded_path": "Extensions/video/netflixgc.com/NetflixGCVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 385,
+   "size_encoded": 1314,
+   "sha256": "75e8ca20ef8f37e98c6ca653986e924d146119fdafcd18c388c8133e6fbea62b",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/blvietsub.xyz/BLVietsubVideo.zip",
+   "encoded_path": "Extensions/video/blvietsub.xyz/BLVietsubVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 9695,
+   "size_encoded": 31024,
+   "sha256": "8682360bc3da12db272a676e3df9e3f5799c78c02ac4941892cba46e33771a61",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/video/blvietsub.xyz/BLVietsubVideo.json",
+   "encoded_path": "Extensions/video/blvietsub.xyz/BLVietsubVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 381,
+   "size_encoded": 1300,
+   "sha256": "7b266c03c8c34ca15dcc7e6757924a0a85c56d0c623ddb9668e388c9b7a364ec",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/hhhtq.team/HHHTQVideo.zip",
+   "encoded_path": "Extensions/video/hhhtq.team/HHHTQVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 11245,
+   "size_encoded": 35984,
+   "sha256": "024aea7a243f7251eca69c14cf28d9af29dc22db88767b0ef9afca657f54809e",
+   "pad_bits": 0
+  },
+  {
+   "source_path": "Extensions/video/hhhtq.team/HHHTQVideo.json",
+   "encoded_path": "Extensions/video/hhhtq.team/HHHTQVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 356,
+   "size_encoded": 1200,
+   "sha256": "97e2c69cb48651899c5f7beadba1b5e0b548ac62782c6e4d943f2b1218a77c7e",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/omofuns.com/OmoFunVideo.zip",
+   "encoded_path": "Extensions/video/omofuns.com/OmoFunVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 37812,
+   "size_encoded": 121000,
+   "sha256": "2c5227dbaa4e041268eaa02bb52339d559eb38a443e2bc698df0c0b045c865ce",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/video/omofuns.com/OmoFunVideo.json",
+   "encoded_path": "Extensions/video/omofuns.com/OmoFunVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 367,
+   "size_encoded": 1242,
+   "sha256": "16c51caa96ccf69d7673977fe75c34f9c55f7fbc2f423dd8849f3ec5d6fdf71a",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/animevsub.fm/AnimeVsubVideo.zip",
+   "encoded_path": "Extensions/video/animevsub.fm/AnimeVsubVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 11311,
+   "size_encoded": 36196,
+   "sha256": "55e64487d67990f213d01231eb6df49bf08b170a846401538797ee1f26b6a5a5",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/video/animevsub.fm/AnimeVsubVideo.json",
+   "encoded_path": "Extensions/video/animevsub.fm/AnimeVsubVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 378,
+   "size_encoded": 1288,
+   "sha256": "161bb8f1f47c03ea6b4f728215878b46ca19cbc3aedc436f4ceafdf0994fbfe5",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/youtube.com/YouTubeVideo.zip",
+   "encoded_path": "Extensions/video/youtube.com/YouTubeVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 12102,
+   "size_encoded": 38728,
+   "sha256": "d1f17c38c2f7c24dc63b28bba17f817691b42b2f351a173f772f5a50006d3499",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/video/youtube.com/YouTubeVideo.json",
+   "encoded_path": "Extensions/video/youtube.com/YouTubeVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 371,
+   "size_encoded": 1258,
+   "sha256": "7a4376ff3e4864d90fadc2270c21e76debc016148455b338b4e7a822d82df942",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/bilibili.tv/BilibiliTVVideo.zip",
+   "encoded_path": "Extensions/video/bilibili.tv/BilibiliTVVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 17859,
+   "size_encoded": 57150,
+   "sha256": "0b9ecefe7ee88f5d1da0f95dc50a05c20f2714a9c6b7b6f65e5d7d674b54b9a6",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/video/bilibili.tv/BilibiliTVVideo.json",
+   "encoded_path": "Extensions/video/bilibili.tv/BilibiliTVVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 385,
+   "size_encoded": 1308,
+   "sha256": "752ff6ddbba43fa262846ac60087edb59798f979226d788dcafa666b45f5df78",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/youku.tv/YOUKUVideo.zip",
+   "encoded_path": "Extensions/video/youku.tv/YOUKUVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 16568,
+   "size_encoded": 53018,
+   "sha256": "ebc208fe24619f01ccc60a9bcb2f6fef36784315bb9a7091d8c6ab6c5c221e75",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/video/youku.tv/YOUKUVideo.json",
+   "encoded_path": "Extensions/video/youku.tv/YOUKUVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 354,
+   "size_encoded": 1190,
+   "sha256": "83ad4ab9ae3a180ab9694df3181e8f37a5df6528c7e0289ac3689110090afd7c",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/wetv.vip/WeTVVideo.zip",
+   "encoded_path": "Extensions/video/wetv.vip/WeTVVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 17108,
+   "size_encoded": 54746,
+   "sha256": "a8148b2eaf9fa3f07f72f9277b50e2365beb7fdc3dcba106d1fa9f18795ae04d",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/video/wetv.vip/WeTVVideo.json",
+   "encoded_path": "Extensions/video/wetv.vip/WeTVVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 346,
+   "size_encoded": 1160,
+   "sha256": "2d0236ae327d36aad424d8afbc1670fa68605aaacf7ff43761b9b26cc0c8e063",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/tiktok.com/TikTokVideo.zip",
+   "encoded_path": "Extensions/video/tiktok.com/TikTokVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 10758,
+   "size_encoded": 34426,
+   "sha256": "97494d9f3bd7b4f67d02d381d884c914d89bdaff8ce4cd8c9ad6e06e58966bab",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/video/tiktok.com/TikTokVideo.json",
+   "encoded_path": "Extensions/video/tiktok.com/TikTokVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 364,
+   "size_encoded": 1230,
+   "sha256": "f8eddb736a43fe8f498a4ea7db290b5cfcfb365553f1cce3541423cdee2b541e",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/w.mgtv.com/MGTVVideo.zip",
+   "encoded_path": "Extensions/video/w.mgtv.com/MGTVVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 7617,
+   "size_encoded": 24376,
+   "sha256": "989ce83d3e5db3d25901eea2b56567f056109722f79b7325a6e6e65c5d1180da",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/video/w.mgtv.com/MGTVVideo.json",
+   "encoded_path": "Extensions/video/w.mgtv.com/MGTVVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 352,
+   "size_encoded": 1178,
+   "sha256": "84684af7bc37984757058044ac28890eb48f67fad98f7eadd1e515d66516005b",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/dailymotion.com/DailymotionVideo.zip",
+   "encoded_path": "Extensions/video/dailymotion.com/DailymotionVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 5666,
+   "size_encoded": 18132,
+   "sha256": "29617b978840287ca3898e57e7b1fa4297b8a29eba1a80821bd27dc8288ce5da",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/video/dailymotion.com/DailymotionVideo.json",
+   "encoded_path": "Extensions/video/dailymotion.com/DailymotionVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 399,
+   "size_encoded": 1370,
+   "sha256": "86a28f583219959da5d49da8ef4610f3152e112a3bf3b4e15c8a20670155f42e",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/bilibili.com/TrmBVideo.zip",
+   "encoded_path": "Extensions/video/bilibili.com/TrmBVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 15331,
+   "size_encoded": 49060,
+   "sha256": "95fec2488844a146990d776f9658d81f8ccccb271c5c4d99f1a5d664e6578251",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/video/bilibili.com/TrmBVideo.json",
+   "encoded_path": "Extensions/video/bilibili.com/TrmBVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 370,
+   "size_encoded": 1232,
+   "sha256": "54422eafc12b3eb50b381c4c5f0481e71298139ece07597ee991761ca90f7f3b",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/iptv-org.github.io/XemtiViVideo.zip",
+   "encoded_path": "Extensions/video/iptv-org.github.io/XemtiViVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 11979,
+   "size_encoded": 38334,
+   "sha256": "9782292832aae0b2c574c6e8c118dd32bf56cb5b636884981c491bb68ab69f98",
+   "pad_bits": 3
+  },
+  {
+   "source_path": "Extensions/video/iptv-org.github.io/XemtiViVideo.json",
+   "encoded_path": "Extensions/video/iptv-org.github.io/XemtiViVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 412,
+   "size_encoded": 1400,
+   "sha256": "9f2c09ceb31cc0b00c3e476cac2b6be0a5329a857beabdf10a4863444fcb5691",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/pinedrama.com/PineDramaVideo.zip",
+   "encoded_path": "Extensions/video/pinedrama.com/PineDramaVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 15982,
+   "size_encoded": 51144,
+   "sha256": "f217f8c4e731cff1fb09b1857dd88344bf5fb3b948ff35144219cd3c50e0aa83",
+   "pad_bits": 4
+  },
+  {
+   "source_path": "Extensions/video/pinedrama.com/PineDramaVideo.json",
+   "encoded_path": "Extensions/video/pinedrama.com/PineDramaVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 381,
+   "size_encoded": 1300,
+   "sha256": "31eac8fe49a1a86623f4f2761e5256cf615309cc0d64fa46e1a5eb88b6ac36cf",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/phimai.online/PhimAIHotVideo.zip",
+   "encoded_path": "Extensions/video/phimai.online/PhimAIHotVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 11121,
+   "size_encoded": 35588,
+   "sha256": "099b56914c64acf6a183cbcb61824904e0398c9e093679073f7167c5347f8ce8",
+   "pad_bits": 2
+  },
+  {
+   "source_path": "Extensions/video/phimai.online/PhimAIHotVideo.json",
+   "encoded_path": "Extensions/video/phimai.online/PhimAIHotVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 385,
+   "size_encoded": 1304,
+   "sha256": "8ef389b5d92b37ee6e8599500c923ec0ede7a0c51557ad1e06a8dea969ae39ea",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/91porna.com/91PornaShortsVideo.zip",
+   "encoded_path": "Extensions/video/91porna.com/91PornaShortsVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 11278,
+   "size_encoded": 36090,
+   "sha256": "57ff52f3abd2e3c8611514d9547e89d83ea136ab33c2f656e79d0f8dd10f8894",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/video/91porna.com/91PornaShortsVideo.json",
+   "encoded_path": "Extensions/video/91porna.com/91PornaShortsVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 393,
+   "size_encoded": 1370,
+   "sha256": "d95ecc164a738aab58bc0e4d42bc80440fe4b8a22e2fa91233cba76639cdc644",
+   "pad_bits": null
+  },
+  {
+   "source_path": "Extensions/video/stripchat.global/StripchatVideo.zip",
+   "encoded_path": "Extensions/video/stripchat.global/StripchatVideo.zip.mahoa.txt",
+   "method": "bytes",
+   "size_source": 13468,
+   "size_encoded": 43098,
+   "sha256": "862896ea0a00857d31998b977fafb26d6ae1bc095eab310420acb8ff2cb0218e",
+   "pad_bits": 1
+  },
+  {
+   "source_path": "Extensions/video/stripchat.global/StripchatVideo.json",
+   "encoded_path": "Extensions/video/stripchat.global/StripchatVideo.json.mahoa.txt",
+   "method": "text",
+   "size_source": 390,
+   "size_encoded": 1336,
+   "sha256": "99b000a8d7d64c7629de125b83808a95c4a5ca745527c32274863b3d61210228",
    "pad_bits": null
   }
  ],
