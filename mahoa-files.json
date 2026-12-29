@@ -1685,7 +1685,115 @@
  },
  {
   "path": "Extensions/video.json",
-  "size": 1068
+  "size": 25536
+ },
+ {
+  "path": "Extensions/video/91porna.com/91PornaShortsVideo.icon.png",
+  "size": 7810
+ },
+ {
+  "path": "Extensions/video/91porna.com/91PornaShortsVideo.json.mahoa.txt",
+  "size": 1370
+ },
+ {
+  "path": "Extensions/video/91porna.com/91PornaShortsVideo.zip.mahoa.txt",
+  "size": 36090
+ },
+ {
+  "path": "Extensions/video/animevsub.fm/AnimeVsubVideo.icon.png",
+  "size": 6172
+ },
+ {
+  "path": "Extensions/video/animevsub.fm/AnimeVsubVideo.json.mahoa.txt",
+  "size": 1288
+ },
+ {
+  "path": "Extensions/video/animevsub.fm/AnimeVsubVideo.zip.mahoa.txt",
+  "size": 36196
+ },
+ {
+  "path": "Extensions/video/bilibili.com/TrmBVideo.icon.png",
+  "size": 10914
+ },
+ {
+  "path": "Extensions/video/bilibili.com/TrmBVideo.json.mahoa.txt",
+  "size": 1232
+ },
+ {
+  "path": "Extensions/video/bilibili.com/TrmBVideo.zip.mahoa.txt",
+  "size": 49060
+ },
+ {
+  "path": "Extensions/video/bilibili.tv/BilibiliTVVideo.icon.png",
+  "size": 12775
+ },
+ {
+  "path": "Extensions/video/bilibili.tv/BilibiliTVVideo.json.mahoa.txt",
+  "size": 1308
+ },
+ {
+  "path": "Extensions/video/bilibili.tv/BilibiliTVVideo.zip.mahoa.txt",
+  "size": 57150
+ },
+ {
+  "path": "Extensions/video/blvietsub.xyz/BLVietsubVideo.icon.png",
+  "size": 3464
+ },
+ {
+  "path": "Extensions/video/blvietsub.xyz/BLVietsubVideo.json.mahoa.txt",
+  "size": 1300
+ },
+ {
+  "path": "Extensions/video/blvietsub.xyz/BLVietsubVideo.zip.mahoa.txt",
+  "size": 31024
+ },
+ {
+  "path": "Extensions/video/dailymotion.com/DailymotionVideo.icon.png",
+  "size": 1608
+ },
+ {
+  "path": "Extensions/video/dailymotion.com/DailymotionVideo.json.mahoa.txt",
+  "size": 1370
+ },
+ {
+  "path": "Extensions/video/dailymotion.com/DailymotionVideo.zip.mahoa.txt",
+  "size": 18132
+ },
+ {
+  "path": "Extensions/video/gamomephim.org/GMMPhimVideo.icon.png",
+  "size": 27482
+ },
+ {
+  "path": "Extensions/video/gamomephim.org/GMMPhimVideo.json.mahoa.txt",
+  "size": 1310
+ },
+ {
+  "path": "Extensions/video/gamomephim.org/GMMPhimVideo.zip.mahoa.txt",
+  "size": 105950
+ },
+ {
+  "path": "Extensions/video/hhhtq.team/HHHTQVideo.icon.png",
+  "size": 5774
+ },
+ {
+  "path": "Extensions/video/hhhtq.team/HHHTQVideo.json.mahoa.txt",
+  "size": 1200
+ },
+ {
+  "path": "Extensions/video/hhhtq.team/HHHTQVideo.zip.mahoa.txt",
+  "size": 35984
+ },
+ {
+  "path": "Extensions/video/iptv-org.github.io/XemtiViVideo.icon.png",
+  "size": 7793
+ },
+ {
+  "path": "Extensions/video/iptv-org.github.io/XemtiViVideo.json.mahoa.txt",
+  "size": 1400
+ },
+ {
+  "path": "Extensions/video/iptv-org.github.io/XemtiViVideo.zip.mahoa.txt",
+  "size": 38334
  },
  {
   "path": "Extensions/video/kkphim.com/KKPhimVideo.icon.png",
@@ -1700,16 +1808,232 @@
   "size": 18270
  },
  {
+  "path": "Extensions/video/luphim.com/LuPhimVideo.icon.png",
+  "size": 17704
+ },
+ {
+  "path": "Extensions/video/luphim.com/LuPhimVideo.json.mahoa.txt",
+  "size": 1216
+ },
+ {
+  "path": "Extensions/video/luphim.com/LuPhimVideo.zip.mahoa.txt",
+  "size": 73716
+ },
+ {
+  "path": "Extensions/video/motchillr.nl/MotChillVideo.icon.png",
+  "size": 12103
+ },
+ {
+  "path": "Extensions/video/motchillr.nl/MotChillVideo.json.mahoa.txt",
+  "size": 1272
+ },
+ {
+  "path": "Extensions/video/motchillr.nl/MotChillVideo.zip.mahoa.txt",
+  "size": 57262
+ },
+ {
+  "path": "Extensions/video/netflixgc.com/NetflixGCVideo.icon.png",
+  "size": 9239
+ },
+ {
+  "path": "Extensions/video/netflixgc.com/NetflixGCVideo.json.mahoa.txt",
+  "size": 1314
+ },
+ {
+  "path": "Extensions/video/netflixgc.com/NetflixGCVideo.zip.mahoa.txt",
+  "size": 48142
+ },
+ {
+  "path": "Extensions/video/omofuns.com/OmoFunVideo.icon.png",
+  "size": 32289
+ },
+ {
+  "path": "Extensions/video/omofuns.com/OmoFunVideo.json.mahoa.txt",
+  "size": 1242
+ },
+ {
+  "path": "Extensions/video/omofuns.com/OmoFunVideo.zip.mahoa.txt",
+  "size": 121000
+ },
+ {
+  "path": "Extensions/video/phimai.online/PhimAIHotVideo.icon.png",
+  "size": 5624
+ },
+ {
+  "path": "Extensions/video/phimai.online/PhimAIHotVideo.json.mahoa.txt",
+  "size": 1304
+ },
+ {
+  "path": "Extensions/video/phimai.online/PhimAIHotVideo.zip.mahoa.txt",
+  "size": 35588
+ },
+ {
+  "path": "Extensions/video/phimflex.com/PhimFlexVideo.icon.png",
+  "size": 21484
+ },
+ {
+  "path": "Extensions/video/phimflex.com/PhimFlexVideo.json.mahoa.txt",
+  "size": 1272
+ },
+ {
+  "path": "Extensions/video/phimflex.com/PhimFlexVideo.zip.mahoa.txt",
+  "size": 87236
+ },
+ {
+  "path": "Extensions/video/phimfun.net/PhimFunVideo.icon.png",
+  "size": 8865
+ },
+ {
+  "path": "Extensions/video/phimfun.net/PhimFunVideo.json.mahoa.txt",
+  "size": 1244
+ },
+ {
+  "path": "Extensions/video/phimfun.net/PhimFunVideo.zip.mahoa.txt",
+  "size": 43816
+ },
+ {
+  "path": "Extensions/video/phimtv2.com/PhimTV2Video.icon.png",
+  "size": 4147
+ },
+ {
+  "path": "Extensions/video/phimtv2.com/PhimTV2Video.json.mahoa.txt",
+  "size": 1258
+ },
+ {
+  "path": "Extensions/video/phimtv2.com/PhimTV2Video.zip.mahoa.txt",
+  "size": 29224
+ },
+ {
+  "path": "Extensions/video/pinedrama.com/PineDramaVideo.icon.png",
+  "size": 10233
+ },
+ {
+  "path": "Extensions/video/pinedrama.com/PineDramaVideo.json.mahoa.txt",
+  "size": 1300
+ },
+ {
+  "path": "Extensions/video/pinedrama.com/PineDramaVideo.zip.mahoa.txt",
+  "size": 51144
+ },
+ {
+  "path": "Extensions/video/rophimz.org.vc/ShowboxVideo.icon.png",
+  "size": 24686
+ },
+ {
+  "path": "Extensions/video/rophimz.org.vc/ShowboxVideo.json.mahoa.txt",
+  "size": 1274
+ },
+ {
+  "path": "Extensions/video/rophimz.org.vc/ShowboxVideo.zip.mahoa.txt",
+  "size": 95128
+ },
+ {
+  "path": "Extensions/video/stripchat.global/StripchatVideo.icon.png",
+  "size": 9433
+ },
+ {
+  "path": "Extensions/video/stripchat.global/StripchatVideo.json.mahoa.txt",
+  "size": 1336
+ },
+ {
+  "path": "Extensions/video/stripchat.global/StripchatVideo.zip.mahoa.txt",
+  "size": 43098
+ },
+ {
+  "path": "Extensions/video/tiktok.com/TikTokVideo.icon.png",
+  "size": 6988
+ },
+ {
+  "path": "Extensions/video/tiktok.com/TikTokVideo.json.mahoa.txt",
+  "size": 1230
+ },
+ {
+  "path": "Extensions/video/tiktok.com/TikTokVideo.zip.mahoa.txt",
+  "size": 34426
+ },
+ {
+  "path": "Extensions/video/vieflix.my/VieFlixVideo.icon.png",
+  "size": 16579
+ },
+ {
+  "path": "Extensions/video/vieflix.my/VieFlixVideo.json.mahoa.txt",
+  "size": 1232
+ },
+ {
+  "path": "Extensions/video/vieflix.my/VieFlixVideo.zip.mahoa.txt",
+  "size": 67364
+ },
+ {
+  "path": "Extensions/video/vsmov.com/VSMOVVideo.icon.png",
+  "size": 10001
+ },
+ {
+  "path": "Extensions/video/vsmov.com/VSMOVVideo.json.mahoa.txt",
+  "size": 1188
+ },
+ {
+  "path": "Extensions/video/vsmov.com/VSMOVVideo.zip.mahoa.txt",
+  "size": 48490
+ },
+ {
+  "path": "Extensions/video/w.mgtv.com/MGTVVideo.icon.png",
+  "size": 2031
+ },
+ {
+  "path": "Extensions/video/w.mgtv.com/MGTVVideo.json.mahoa.txt",
+  "size": 1178
+ },
+ {
+  "path": "Extensions/video/w.mgtv.com/MGTVVideo.zip.mahoa.txt",
+  "size": 24376
+ },
+ {
+  "path": "Extensions/video/wetv.vip/WeTVVideo.icon.png",
+  "size": 10602
+ },
+ {
+  "path": "Extensions/video/wetv.vip/WeTVVideo.json.mahoa.txt",
+  "size": 1160
+ },
+ {
+  "path": "Extensions/video/wetv.vip/WeTVVideo.zip.mahoa.txt",
+  "size": 54746
+ },
+ {
+  "path": "Extensions/video/youku.tv/YOUKUVideo.icon.png",
+  "size": 9479
+ },
+ {
+  "path": "Extensions/video/youku.tv/YOUKUVideo.json.mahoa.txt",
+  "size": 1190
+ },
+ {
+  "path": "Extensions/video/youku.tv/YOUKUVideo.zip.mahoa.txt",
+  "size": 53018
+ },
+ {
+  "path": "Extensions/video/youtube.com/YouTubeVideo.icon.png",
+  "size": 3696
+ },
+ {
+  "path": "Extensions/video/youtube.com/YouTubeVideo.json.mahoa.txt",
+  "size": 1258
+ },
+ {
+  "path": "Extensions/video/youtube.com/YouTubeVideo.zip.mahoa.txt",
+  "size": 38728
+ },
+ {
   "path": "README_MAHOA.md",
   "size": 2665
  },
  {
   "path": "ext.json",
-  "size": 118233
+  "size": 142700
  },
  {
   "path": "manifest.json",
-  "size": 100851
+  "size": 118546
  },
  {
   "path": "tts.json",
